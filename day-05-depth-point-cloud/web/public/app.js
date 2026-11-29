@@ -15,7 +15,7 @@ const ui = {
   thumbs: $("thumbs"), photo: $("photo"), depthmap: $("depthmap"),
   step: $("step"), maxd: $("maxd"), fov: $("fov"),
   stepV: $("stepV"), maxdV: $("maxdV"), fovV: $("fovV"),
-  ply: $("ply"), views: $("views"), stats: $("stats"), empty: $("empty"), viewer: $("viewer"),
+  ply: $("ply"), views: $("views"), mOpen: $("mOpen"), mExport: $("mExport"), mAbout: $("mAbout"), stats: $("stats"), empty: $("empty"), viewer: $("viewer"),
 };
 
 let session = null, backend = "";
@@ -116,13 +116,13 @@ async function handleFile(file) {
   rebuild();
   frame("camera");
   setStatus(`Done in ${(ms / 1000).toFixed(1)} s on ${backend}.`, 1);
-  ui.ply.disabled = false;
-  ui.views.hidden = false;
+  ui.ply.disabled = ui.mExport.disabled = false;
+  for (const b of ui.views.querySelectorAll("button")) b.disabled = false;
   ui.empty.hidden = true;
 }
 
-// Magma colour map (reversed, so near = bright), matching the notebook.
-const MAGMA = ["#000004", "#1c1044", "#4f127b", "#812581", "#b5367a", "#e55064", "#fb8761", "#fec287", "#fcfdbf"]
+// Four-tone "pixel forest" ramp: far = dark pine, near = cream.
+const MAGMA = ["#141411", "#1f3a20", "#2c5a2a", "#4f9a3a", "#9bd14f", "#e8e3c3"]
   .map((h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)));
 function magmaR(t) {
   const x = (1 - Math.min(1, Math.max(0, t))) * (MAGMA.length - 1);
@@ -131,7 +131,9 @@ function magmaR(t) {
 }
 
 function drawDepthMap() {
-  const { depth, W, H } = current, maxd = +ui.maxd.value;
+  const { depth, W, H } = current;
+  let far = 0; for (const d of depth) far = Math.max(far, d);
+  const maxd = Math.min(+ui.maxd.value, far);   // use the photo's own range for contrast
   const cv = ui.depthmap; cv.width = W; cv.height = H;
   const ctx = cv.getContext("2d"), img = ctx.createImageData(W, H);
   for (let i = 0; i < W * H; i++) {
@@ -165,9 +167,9 @@ function toPoints(step, maxDepth, fovDeg) {
 
 // ------------------------------------------------------------- three.js
 const renderer = new THREE.WebGLRenderer({ canvas: $("three"), antialias: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setPixelRatio(1);                    // chunky pixels on purpose (CSS: image-rendering: pixelated)
 const scene = new THREE.Scene();
-scene.background = new THREE.Color(0x0b0b0d);
+scene.background = new THREE.Color(0x1c1c18);
 const camera = new THREE.PerspectiveCamera(50, 1, 0.05, 2000);
 camera.up.set(0, 0, 1);                       // Z-up scene, same as the PLY / Rhino
 const controls = new OrbitControls(camera, renderer.domElement);
@@ -188,7 +190,7 @@ const material = new THREE.ShaderMaterial({
     void main() { gl_FragColor = vec4(vColor, 1.0); }`,
 });
 let points = null;
-const grid = new THREE.GridHelper(200, 40, 0x333338, 0x1e1e22);
+const grid = new THREE.GridHelper(200, 40, 0x4f9a3a, 0x2c5a2a);
 grid.rotation.x = Math.PI / 2;                // lay the grid on the XY ground plane
 scene.add(grid);
 
@@ -206,11 +208,12 @@ function rebuild() {
   // drop the grid to the lowest points (roughly the street)
   let minZ = 0; for (let i = 2; i < cloud.pos.length; i += 3) minZ = Math.min(minZ, cloud.pos[i]);
   grid.position.z = minZ;
-  ui.stats.textContent = `${cloud.n.toLocaleString()} points · metres · Z-up`;
+  ui.stats.textContent = `${cloud.n.toLocaleString()} points`;
 }
 
 function frame(view) {
   if (!cloud) return;
+  for (const b of ui.views.querySelectorAll("button")) b.classList.toggle("on", b.dataset.view === view);
   const { W, H } = current, hfov = +ui.fov.value * Math.PI / 180;
   let far = 0; for (let i = 1; i < cloud.pos.length; i += 3) far += cloud.pos[i];
   const mid = far / Math.max(1, cloud.n);    // mean forward distance
@@ -270,7 +273,9 @@ function downloadPLY() {
 }
 
 // ------------------------------------------------------------------- ui
+const fill = (el) => el.style.setProperty("--fill", `${(el.value - el.min) / (el.max - el.min) * 100}%`);
 const label = () => {
+  [ui.step, ui.maxd, ui.fov].forEach(fill);
   ui.stepV.textContent = `${ui.step.value} px`;
   ui.maxdV.textContent = `${ui.maxd.value} m`;
   ui.fovV.textContent = `${ui.fov.value}°`;
@@ -278,7 +283,9 @@ const label = () => {
 ui.step.oninput = () => { label(); rebuild(); };
 ui.fov.oninput = () => { label(); rebuild(); };
 ui.maxd.oninput = () => { label(); if (current) { drawDepthMap(); rebuild(); } };
-ui.ply.onclick = downloadPLY;
+ui.ply.onclick = ui.mExport.onclick = downloadPLY;
+ui.mOpen.onclick = () => ui.file.click();
+ui.mAbout.onclick = () => $("about").scrollIntoView({ behavior: "smooth" });
 ui.views.onclick = (e) => { const v = e.target.dataset.view; if (v) frame(v); };
 ui.drop.onclick = () => ui.file.click();
 ui.drop.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ui.file.click(); } };
@@ -293,4 +300,4 @@ resize();
 loadModel().catch((e) => { console.error(e); setStatus(`Error: ${e.message}`); });
 
 // for testing from the console
-window.__depthApp = { handleFile, buildPLY, get cloud() { return cloud; }, get current() { return current; } };
+window.__depthApp = { handleFile, buildPLY, renderer, camera, controls, scene, material, frame, resize, get cloud() { return cloud; }, get current() { return current; } };

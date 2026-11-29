@@ -5,6 +5,8 @@ Upload a street or site photo. **Depth Anything V2 (Metric, Outdoor)** estimates
 ![point cloud views](images/point_cloud_views.png)
 *A Barcelona street photo, rebuilt as 421,500 coloured points.*
 
+**▶ Try it in your browser: [photo-to-point-cloud.pages.dev](https://photo-to-point-cloud.pages.dev)** · [orbit video](media/point_cloud_orbit.mp4)
+
 ```
 photo ──► Depth Anything V2 (metric outdoor) ──► depth map (m) ──► pinhole back-projection ──► coloured points ──► Plotly view + cloud.ply
 ```
@@ -64,7 +66,11 @@ Open the notebook, select the `.venv` kernel, set `PHOTO` to your image, and Run
 
 ## Web version
 
-[`web/`](web/) is the same pipeline as a static website that runs fully in the browser: the model is converted to ONNX (fp16) and runs with WebGPU, and the cloud is drawn with Three.js. It's hosted on Cloudflare Pages. See [web/README.md](web/README.md).
+**Live: [photo-to-point-cloud.pages.dev](https://photo-to-point-cloud.pages.dev)**
+
+[`web/`](web/) is the same pipeline as a static website that runs fully in the browser: the model is converted to ONNX (fp16) and runs with WebGPU, and the cloud is drawn with Three.js in a retro pixel-game interface. It's hosted on Cloudflare Pages. See [web/README.md](web/README.md).
+
+[`media/point_cloud_orbit.mp4`](media/point_cloud_orbit.mp4) is a 14 s, 1080×1350 orbit around a cloud made from one photo of a Barcelona Gothic Quarter street (398,860 points). It was rendered frame by frame from the site.
 
 ## Next
 

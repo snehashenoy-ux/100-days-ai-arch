@@ -3,6 +3,10 @@
 The Day 05 notebook, rebuilt as a static website that runs **entirely in the browser**.
 Hosted free on Cloudflare Pages, with no server; photos never leave the visitor's device.
 
+**Live: https://photo-to-point-cloud.pages.dev**
+
+The interface is styled like a retro pixel-art strategy game: a cream-on-charcoal palette with forest greens, Silkscreen and VT323 pixel fonts, framed windows, and a 3D view rendered at 1× resolution and scaled up with nearest-neighbour filtering, so the cloud looks pixelated.
+
 ## How it works
 
 | Step | Notebook (Python) | Website (browser) |
@@ -58,9 +62,7 @@ python3 web/tools/serve.py
 
 ```bash
 cd web
-npx wrangler pages project create photo-to-point-cloud --production-branch main --force
-npx wrangler pages deploy --branch main --force
+npx wrangler pages deploy public --project-name photo-to-point-cloud --branch main --commit-dirty=true
 ```
 
-`--force` uses classic Pages directly: recent wrangler versions otherwise hand off to Workers.
 Add `?cpu` to the URL to test the no-WebGPU fallback.
