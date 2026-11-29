@@ -11,3 +11,4 @@ One AI-for-architecture project a day: tools, models, apps and experiments in co
 | 04 | [Can CLIP Read Architectural Style?](day-04-clip-style-classifier/) | Python · open_clip · kagglehub · PIL |
 | 05 | [One Photo → 3D Point Cloud](day-05-depth-point-cloud/) · [live](https://photo-to-point-cloud.pages.dev) | Python · Depth Anything V2 · Gradio · Plotly · Open3D · ONNX · WebGPU · Three.js |
 | 06 | [Prompt → Pavilion](day-06-prompt-to-pavilion/) | Python · Ollama (qwen2.5) · pydantic · Grasshopper · Rhino 8 |
+| 07 | [Website v0](day-07-website/) · [live](https://snehashenoy-ux.github.io) | HTML · CSS · JS · GitHub Pages |
