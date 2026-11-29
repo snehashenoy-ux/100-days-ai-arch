@@ -3,6 +3,14 @@
 Type a sentence and get a pavilion. A local LLM (Ollama, `qwen2.5:14b`) turns a description into
 numbers, and Grasshopper turns those numbers into a Voronoi gridshell.
 
+![Reading pavilion](media/reading_pavilion.jpg)
+
+[▶ Build video](media/build_steps.mp4): footprint → Voronoi → arches → shell → wrap → frame, then the two other prompts.
+
+| porous canopy | heavy shelter |
+|---|---|
+| ![](media/porous_canopy.png) | ![](media/heavy_shelter.png) |
+
 ```
 prompt ──► prompt_to_params.py (Ollama + pydantic) ──► params.json ──► Grasshopper ──► gridshell
 ```
@@ -31,7 +39,7 @@ Each run saves `params/<name>.json` and copies it to `params.json`, the file Gra
 
 | prompt | span×depth | h | cells | opening | curv | member |
 |---|---|---|---|---|---|---|
-| a light, porous canopy for a plaza | 30×20 | 6 | 150 | 0.9 | 0.1 | 0.05 |
+| a light, porous canopy for a plaza | 30×20 | 6 | 150 | 0.9 | 0.0 | 0.05 |
 | a heavy, sheltering pavilion for a rainy climate | 15×12 | 6 | 40 | 0.3 | 0.2 | 0.2 |
 | a playful, tall reading pavilion for a children's park | 15×12 | 7 | 90 | 0.6 | 0.3 | 0.1 |
 
@@ -42,26 +50,20 @@ the values into range as a last resort.
 
 ## Grasshopper wiring (Rhino 8)
 
-**1. Read the JSON**
-- **File Path** → right-click → *Set one file* → `params.json` → right-click → **Synchronise**
-- → **Python 3 Script**, with the code from [`grasshopper/read_params.py`](grasshopper/read_params.py)
-  (input `path`; outputs `span depth height cells opening curvature member seed rationale`)
-- `rationale` → **Panel**, so you can see why the LLM chose these numbers
+Open [`grasshopper/prompt_to_pavilion.gh`](grasshopper/prompt_to_pavilion.gh). The File Path component
+must point at this folder's `params.json`, with Synchronise on.
 
-**2. Flat Voronoi pattern**
-- **Rectangle** (XY plane, X = `span`, Y = `depth`) → **Boundary Surfaces** → the *base surface*
-- **Populate 2D** (region = rectangle, count = `cells`, seed = `seed`) → **Voronoi** (boundary = rectangle)
-- **Area** of each cell → centroid → **Scale** (factor = `opening`) → the *holes*
+1. **Read**: File Path → Python 3 Script ([`read_params.py`](grasshopper/read_params.py)) → one output per parameter
+2. **Flat pattern**: Rectangle (`span` × `depth`) → Populate 2D (`cells`, `seed`) → Voronoi
+3. **Holes**: Area (centroids) → Scale each cell by `opening`
+4. **Shell**:
+   - x positions `0, span/2, span`
+   - arc heights `end, height, end`, where `end = height·(1 − 0.9·curvature)`
+   - 3 × Construct Point → Arc 3Pt → **Rebuild Curve** (degree 3) → Loft
+5. **Flat source**: Line from point A to point C (same 3 x positions) → Loft. Its U/V directions match the shell.
+6. **Wrap**: Map to Surface (S = flat source, T = shell), once for the cells and once for the holes
+7. **Physical**: Pipe the cells (radius `member/2`); Merge(grafted cells, grafted holes) → Loft → ring panels
 
-**3. Curved surface**
-- Three **Arc 3Pt** curves across the depth at x = 0, span/2 and span. The middle arc's peak is
-  `height`; the end arcs' peak is `height × (1 − curvature)`, so curvature 0 gives a barrel and 1 gives a dome.
-- **Loft** the three arcs → the *shell surface*
-
-**4. Wrap the pattern onto the shell**
-- **Map to Surface**: curves = cells and holes, source = base surface, target = shell surface
-- Frame: **Pipe** the mapped cell edges (radius = `member` / 2)
-- Optional panels: **Boundary Surfaces** with each mapped cell plus its hole, so the hole is cut out
-
-**5. Three pavilions.** Run the script with `--use` for each saved pavilion and screenshot each one
-from the same named view.
+Fixes that were needed:
+- The **Rebuild Curve** step. Without it, the loft makes a 2-face polysurface, and Map to Surface only accepts a single surface.
+- The **lofted flat source** instead of Boundary Surfaces. With Boundary Surfaces, the source and target U/V directions can disagree, which rotates the pattern.

@@ -5,8 +5,8 @@
   "height": 6.0,
   "cells": 150,
   "opening": 0.9,
-  "curvature": 0.1,
+  "curvature": 0.0,
   "member": 0.05,
   "seed": 42,
-  "rationale": "A light, porous canopy for a plaza requires large dimensions with many small cells and thin members to achieve an airy feel."
+  "rationale": "A light and porous canopy for a plaza requires a large span, many small cells with large openings, low curvature, and thin members."
 }
