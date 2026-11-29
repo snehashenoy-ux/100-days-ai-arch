@@ -1,0 +1,12 @@
+{
+  "prompt": "a light, porous canopy for a plaza",
+  "span": 30.0,
+  "depth": 20.0,
+  "height": 6.0,
+  "cells": 150,
+  "opening": 0.9,
+  "curvature": 0.1,
+  "member": 0.05,
+  "seed": 42,
+  "rationale": "A light, porous canopy for a plaza requires large dimensions with many small cells and thin members to achieve an airy feel."
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "a heavy, sheltering pavilion for a rainy climate",
+  "span": 15.0,
+  "depth": 12.0,
+  "height": 6.0,
+  "cells": 40,
+  "opening": 0.3,
+  "curvature": 0.2,
+  "member": 0.2,
+  "seed": 789,
+  "rationale": "The pavilion is designed to be heavy and sheltering, with a moderate span and depth, low but noticeable curvature for protection from rain, fewer cells with small openings, thick members, and a slightly curved form."
+}
