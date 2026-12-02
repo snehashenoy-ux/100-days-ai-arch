@@ -1,0 +1,9 @@
+ollama
+pydantic
+pypdf
+pypdfium2
+pandas
+matplotlib
+pillow
+cryptography
+imageio-ffmpeg
