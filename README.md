@@ -17,3 +17,4 @@ One AI-for-architecture project a day: tools, models, apps and experiments in co
 | 10 | [Webcam Feedback Loops](day-10-webcam-feedback-loops/) | TouchDesigner · frame-difference hand control |
 | 11 | [Daylight Surrogate MLP](day-11-daylight-surrogate/) | Python · PyTorch (MPS) · scikit-learn · pandas · NumPy · ladybug-core |
 | 12 | [Massing Tetris](day-12-massing-tetris/) · [play](https://snehashenoy-ux.github.io/100-days-ai-arch/day-12-massing-tetris/) | p5.js · GitHub Pages |
+| 13 | [Floor Plan Vectoriser (1/2)](day-13-floor-plan-vectoriser/) | Python · OpenCV · scikit-image · svgwrite |
