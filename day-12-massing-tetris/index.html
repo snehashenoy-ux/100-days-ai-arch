@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Massing Tetris · Day 12</title>
+<meta name="description" content="Zoning, but make it Tetris. Stack retail, office and housing inside a site's setbacks and sky plane and hit FAR 5.0 in 30 pieces.">
+<meta property="og:title" content="Massing Tetris · Day 12 of 100">
+<meta property="og:description" content="Zoning, but make it Tetris. Beat my FAR.">
+<meta name="theme-color" content="#0A1626">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A1626'/%3E%3Crect x='6' y='18' width='20' height='8' fill='%23FF9F43'/%3E%3Crect x='10' y='10' width='8' height='8' fill='%234FD1FF'/%3E%3Crect x='18' y='6' width='8' height='12' fill='%236EE7A8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="https://snehashenoy-ux.github.io/#day-12">← Sneha Shenoy / 100 days</a>
+  <span>Day 12 · Massing Tetris</span>
+</header>
+
+<main class="game">
+  <div class="stage">
+    <div id="board"></div>
+    <div id="overlay" class="overlay">
+      <p class="kicker">Day 12 · a zoning game</p>
+      <h1>Massing<br>Tetris</h1>
+      <p>Stack the programme inside the zoning envelope. Reach <b>FAR 5.0</b> in 30 pieces.</p>
+      <ul class="legend">
+        <li><i style="background:#FF9F43"></i><b>Retail</b> must touch the ground floor</li>
+        <li><i style="background:#4FD1FF"></i><b>Office</b> goes anywhere inside the envelope</li>
+        <li><i style="background:#6EE7A8"></i><b>Housing</b> never sits on the ground floor</li>
+      </ul>
+      <p class="small">Red hatch = setback. Dashed lines = 8-floor limit and sky plane. Each broken rule −0.25 FAR, each full floor +0.10. Don't need a piece? Send it to the skip.</p>
+      <button type="button" class="btn" data-act="start">Start ▸</button>
+      <p class="small keys">← → move · ↑ rotate · ↓ soft drop · space drop · X skip · P pause</p>
+    </div>
+  </div>
+
+  <aside class="hud" aria-live="polite">
+    <div class="far-row">
+      <span class="label">FAR</span>
+      <span id="far" class="far">0.00</span>
+      <span class="target">/ 5.00</span>
+    </div>
+    <div class="meter" aria-hidden="true"><span id="meter-fill"></span><span id="meter-mark" class="mark"></span></div>
+    <p id="breakdown" class="small">built 0.00 · plates +0.00 · rules −0.00</p>
+    <dl class="stats">
+      <div><dt>Pieces left</dt><dd id="left">30</dd></div>
+      <div><dt>Rules broken</dt><dd id="viol">0</dd></div>
+      <div class="next"><dt>Next</dt><dd><span id="next-grid" class="next-grid"></span><span id="next-label"></span></dd></div>
+    </dl>
+    <ol id="log" class="log"></ol>
+    <p class="small keys desk">← → move · ↑ rotate · ↓ soft drop<br>space drop · X skip · P pause · R restart</p>
+    <button type="button" id="mute" class="link">Sound: on (M)</button>
+  </aside>
+</main>
+
+<div class="pad" aria-label="Touch controls">
+  <button type="button" data-act="left" aria-label="Move left">◀</button>
+  <button type="button" data-act="rot" aria-label="Rotate">↻</button>
+  <button type="button" data-act="right" aria-label="Move right">▶</button>
+  <button type="button" data-act="down" aria-label="Soft drop">▼</button>
+  <button type="button" data-act="drop" aria-label="Hard drop">⤓</button>
+  <button type="button" data-act="skip" aria-label="Send to skip">Skip</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.min.js"></script>
+<script src="rules.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>
