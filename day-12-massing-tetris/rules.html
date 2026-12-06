@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to play · Massing Tetris</title>
+<meta name="description" content="The rules of Massing Tetris: FAR, setbacks, the height limit, the sky plane, and where retail and housing can go.">
+<meta name="theme-color" content="#0A1626">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="rules-page">
+<header class="top">
+  <a href="index.html">← Back to the game</a>
+  <span>Day 12 · Massing Tetris · How to play</span>
+</header>
+
+<main class="doc">
+  <section class="hero-rules">
+    <h1>How to play</h1>
+    <p class="lead">You're the developer. Blocks of <b class="c-retail">retail</b>, <b class="c-office">office</b> and <b class="c-housing">housing</b> fall onto a site. Build as much as zoning allows (<b>FAR 5.0</b>) in 30 pieces, without breaking the rules.</p>
+    <a class="btn" href="index.html">Play ▸</a>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">01</span> You're looking at a section</h2>
+    <p>The board is a <b>section cut through the site</b>, like an architectural drawing seen from the street. Gravity pulls blocks down onto the ground. Each square is one 3 m bay wide and one floor tall.</p>
+    <figure><div class="mini" data-example="site"></div>
+      <figcaption>Light blue = where you're allowed to build. Red hatch = setbacks. Dashed lines = height limit and sky plane.</figcaption></figure>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">02</span> The goal: FAR 5.0</h2>
+    <p><b>FAR (floor area ratio) = floor area you built ÷ site area.</b> The site is 12 squares wide, so:</p>
+    <ul class="facts">
+      <li>Every square you build <b>inside the light-blue zone</b> adds <b>1/12 ≈ 0.08 FAR</b>.</li>
+      <li>One full floor (12 squares) = <b>FAR 1.00</b>, plus a <b class="c-housing">+0.10 bonus</b> for a complete floor plate.</li>
+      <li>FAR 5.0 = <b>60 squares</b>, about five full floors.</li>
+      <li>Squares outside the zone <b>don't count</b> as floor area.</li>
+    </ul>
+    <figure><div class="mini" data-example="far"></div>
+      <figcaption>A full ground floor of retail: FAR 1.00 + 0.10 bonus = <b>1.10</b>.</figcaption></figure>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">03</span> The five rules (and the red messages)</h2>
+    <p>When a piece lands and breaks a rule, the board flashes red, the squares that caused it get a <b class="c-red">red ✕</b>, and a red line appears in the log, like <code class="c-red">#7 Housing on the ground floor −0.25</code>. <b>#7</b> means it was your 7th piece. <b>Each broken rule costs −0.25 FAR.</b> If one piece breaks two rules, that's −0.50.</p>
+    <p class="tip">💡 <b>Look before you drop:</b> the dashed outline under your piece shows where it will land. If it's <b class="c-red">red</b>, landing there breaks a rule.</p>
+
+    <div class="rules-grid">
+      <article class="rule" id="setback">
+        <div class="mini" data-example="setback"></div>
+        <div>
+          <h3>1 · Stay out of the setbacks</h3>
+          <p class="msg">Log says: <code>… built in the setback −0.25</code></p>
+          <p>The red-hatched column on each side is the setback, a strip that must stay empty. Any square there breaks the rule.</p>
+          <p class="real">In real life: the space between your building and the street or neighbour.</p>
+        </div>
+      </article>
+
+      <article class="rule" id="height">
+        <div class="mini" data-example="height"></div>
+        <div>
+          <h3>2 · Max 8 floors</h3>
+          <p class="msg">Log says: <code>… over the 8-floor limit −0.25</code></p>
+          <p>Floors run GF, 1F … 7F. Anything above the dashed <b>MAX 8 FLOORS</b> line is too tall.</p>
+          <p class="real">In real life: the zoning height limit.</p>
+        </div>
+      </article>
+
+      <article class="rule" id="sky">
+        <div class="mini" data-example="sky"></div>
+        <div>
+          <h3>3 · Don't cut through the sky plane</h3>
+          <p class="msg">Log says: <code>… through the sky plane −0.25</code></p>
+          <p>On the street side (left), the top two floors step back. <b>6F loses its first square, 7F loses its first two.</b> These are the dark squares under the diagonal dashed line.</p>
+          <p class="real">In real life: a 45° line that keeps light reaching the street.</p>
+        </div>
+      </article>
+
+      <article class="rule" id="ground">
+        <div class="mini" data-example="ground"></div>
+        <div>
+          <h3>4 · <span class="c-retail">Retail</span> must touch the ground floor</h3>
+          <p class="msg">Log says: <code>… Retail not on the ground floor −0.25</code></p>
+          <p>At least one square of every orange piece must sit on <b>GF</b>. A retail slab on 1F or higher breaks it, and the whole piece gets a ✕. Tip: stand a 4-long piece on its end (↑ to rotate) and it still touches GF.</p>
+          <p class="real">In real life: shops need street frontage.</p>
+        </div>
+      </article>
+
+      <article class="rule" id="upper">
+        <div class="mini" data-example="upper"></div>
+        <div>
+          <h3>5 · <span class="c-housing">Housing</span> never touches the ground floor</h3>
+          <p class="msg">Log says: <code>… Housing on the ground floor −0.25</code></p>
+          <p>Green pieces can't have any square on <b>GF</b>. Build retail or office first and put housing on top.</p>
+          <p class="real">In real life: no flats at street level, for privacy and noise.</p>
+        </div>
+      </article>
+
+      <article class="rule ok" id="office">
+        <div class="mini" data-example="office"></div>
+        <div>
+          <h3><span class="c-office">Office</span> has no special rule</h3>
+          <p>Blue pieces can go anywhere inside the light-blue zone, ground floor included. Use them to fill gaps.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">04</span> The skip</h2>
+    <p>You get 30 pieces, but they don't all fit legally. Press <kbd>X</kbd> (or <b>Skip</b> on a phone) to throw a piece in the skip. It costs nothing except that piece. <b>Choosing what not to build is part of the game.</b> Example: once the ground floor is full, skip retail instead of stacking it on 1F.</p>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">05</span> Reading the score</h2>
+    <p>Under your FAR you'll see a line like <code>built 4.50 · plates +0.20 · rules −0.75</code>:</p>
+    <ul class="facts">
+      <li><b>built</b>: legal floor area ÷ 12</li>
+      <li><b>plates</b>: +0.10 for each completely filled floor</li>
+      <li><b>rules</b>: −0.25 for each broken rule</li>
+    </ul>
+    <p>After 30 pieces you get a verdict:</p>
+    <dl class="verdicts">
+      <div><dt class="c-housing">Zoning-perfect</dt><dd>FAR 5.0 or more.</dd></div>
+      <div><dt>Under-used site</dt><dd>Below 5.0. You left floor area on the table.</dd></div>
+      <div><dt class="c-red">Over-built</dt><dd>3 or more rules broken, whatever your FAR.</dd></div>
+    </dl>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">06</span> Controls</h2>
+    <dl class="keys-table">
+      <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>move</dd></div>
+      <div><dt><kbd>↑</kbd></dt><dd>rotate</dd></div>
+      <div><dt><kbd>↓</kbd></dt><dd>soft drop (faster)</dd></div>
+      <div><dt><kbd>space</kbd></dt><dd>hard drop (instantly)</dd></div>
+      <div><dt><kbd>X</kbd></dt><dd>send to the skip</dd></div>
+      <div><dt><kbd>P</kbd> <kbd>R</kbd> <kbd>M</kbd></dt><dd>pause · restart · sound</dd></div>
+    </dl>
+    <p class="small">On a phone, use the buttons under the board: ◀ ↻ ▶ ▼ ⤓ Skip.</p>
+  </section>
+
+  <section class="block">
+    <h2><span class="n">07</span> A strategy that works</h2>
+    <ol class="facts">
+      <li>Fill the ground floor with <b class="c-retail">retail</b> and <b class="c-office">office</b>.</li>
+      <li>Stack <b class="c-office">office</b> and <b class="c-housing">housing</b> above. Keep floors flat for the +0.10 bonuses.</li>
+      <li>Watch the top-left: 6F and 7F are shorter.</li>
+      <li>Skip anything that only fits illegally.</li>
+    </ol>
+    <a class="btn" href="index.html">Play ▸</a>
+  </section>
+</main>
+
+<script src="rules.js"></script>
+<script>
+// Mini sections drawn from the same rules.js the game uses, so the drawings can't disagree with it.
+(() => {
+  const C = { retail: "#FF9F43", office: "#4FD1FF", housing: "#6EE7A8" };
+  const FLOORS = 10, S = 18, L = 26, B = 4;      // 10 floors shown, 18 px squares
+  const W = L + MT.COLS * S + 2, H = FLOORS * S + B;
+  const R = (f) => MT.ROWS - 1 - f;               // floor → grid row
+  const cells = (prog, list, ctx = false) => list.map(([c, f]) => ({ prog, c, f, ctx }));
+
+  const EX = {
+    site: [],
+    far: cells("retail", [[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[10,0],[11,0],[12,0]]),
+    setback: [...cells("office", [[10,0],[11,0],[10,1],[11,1]], true), ...cells("office", [[12,0],[13,0],[12,1],[13,1]])],
+    height: [...cells("office", [[6,0],[6,1],[6,2],[6,3],[6,4],[6,5],[6,6]], true), ...cells("housing", [[5,8],[6,8],[7,8],[6,7]])],
+    sky: [...cells("office", [[1,0],[2,0],[1,1],[2,1],[1,2],[2,2],[1,3],[2,3],[1,4],[2,4],[1,5],[2,5]], true), ...cells("housing", [[2,7],[3,7],[1,6],[2,6]])],
+    ground: [...cells("office", [[3,0],[4,0],[5,0]], true), ...cells("retail", [[3,1],[4,1],[5,1]])],
+    upper: cells("housing", [[6,1],[7,1],[7,0],[8,0]]),
+    office: cells("office", [[5,0],[6,0],[5,1],[6,1]]),
+  };
+  const PIECE_RULE = { ground: "retail", upper: "housing" };
+
+  function svg(name) {
+    const list = EX[name];
+    const active = list.filter((x) => !x.ctx);
+    const prog = active[0]?.prog;
+    const issues = prog ? MT.checkPiece(prog, active.map(({ c, f }) => ({ c, r: R(f) }))) : [];
+    const pieceBad = issues.includes("ground") || issues.includes("upper");
+    let s = `<svg viewBox="0 0 ${W} ${H + 16}" role="img" aria-label="Section diagram: ${name}">`;
+    // envelope + grid
+    for (let f = 0; f < FLOORS; f++) for (let c = 0; c < MT.COLS; c++) {
+      const x = L + c * S, y = (FLOORS - 1 - f) * S;
+      s += `<rect x="${x}" y="${y}" width="${S}" height="${S}" fill="${MT.inEnvelope(c, R(f)) ? "#163052" : "#0A1626"}" stroke="#1C3A5E" stroke-width="1"/>`;
+    }
+    // setback hatch
+    for (const c of [0, MT.COLS - 1]) {
+      const x = L + c * S;
+      for (let k = -FLOORS * S; k < FLOORS * S; k += 7) s += `<line x1="${x}" y1="${k + S}" x2="${x + S}" y2="${k}" stroke="rgba(255,90,90,.45)" clip-path="url(#cl${c}${name})"/>`;
+      s += `<clipPath id="cl${c}${name}"><rect x="${x}" y="0" width="${S}" height="${FLOORS * S}"/></clipPath>`;
+    }
+    s += `<line x1="${L + S}" y1="0" x2="${L + S}" y2="${FLOORS * S}" stroke="#FF5A5A" stroke-width="1.5"/><line x1="${L + (MT.COLS - 1) * S}" y1="0" x2="${L + (MT.COLS - 1) * S}" y2="${FLOORS * S}" stroke="#FF5A5A" stroke-width="1.5"/>`;
+    // height line + sky plane
+    const yMax = (FLOORS - MT.MAX_FLOORS) * S, y6 = (FLOORS - MT.SKY_FROM) * S;
+    s += `<line x1="${L + S}" y1="${yMax}" x2="${L + (MT.COLS - 1) * S}" y2="${yMax}" stroke="#CFE6FF" stroke-dasharray="5 4" stroke-width="1.5"/>`;
+    s += `<line x1="${L + S}" y1="${y6}" x2="${L + 4 * S}" y2="${y6 - 3 * S}" stroke="#CFE6FF" stroke-dasharray="5 4" stroke-width="1.5"/>`;
+    // floor labels
+    for (let f = 0; f < MT.MAX_FLOORS; f++) s += `<text x="${L - 4}" y="${(FLOORS - 1 - f) * S + S * 0.72}" text-anchor="end" class="fl">${f ? f + "F" : "GF"}</text>`;
+    // blocks
+    for (const b of list) {
+      const x = L + b.c * S, y = (FLOORS - 1 - b.f) * S;
+      const bad = !b.ctx && (pieceBad || !MT.inEnvelope(b.c, R(b.f)));
+      s += `<rect x="${x + 1}" y="${y + 1}" width="${S - 2}" height="${S - 2}" rx="2" fill="${C[b.prog]}" opacity="${b.ctx ? 0.45 : 1}"/>`;
+      if (bad) s += `<path d="M${x + 4} ${y + 4}L${x + S - 4} ${y + S - 4}M${x + S - 4} ${y + 4}L${x + 4} ${y + S - 4}" stroke="#0A1626" stroke-width="2"/><rect x="${x + 1.5}" y="${y + 1.5}" width="${S - 3}" height="${S - 3}" rx="2" fill="none" stroke="#FF5A5A" stroke-width="2"/>`;
+    }
+    // ground
+    s += `<line x1="0" y1="${FLOORS * S + 1}" x2="${W}" y2="${FLOORS * S + 1}" stroke="#CFE6FF" stroke-width="3"/>`;
+    s += `<text x="${L}" y="${H + 13}" class="fl">◂ STREET</text><text x="${W - 2}" y="${H + 13}" text-anchor="end" class="fl">REAR ▸</text>`;
+    const tag = name === "site" || name === "far" || name === "office" ? "" : issues.length ? `<text x="${W - S - 8}" y="14" text-anchor="end" class="tag bad">−${(issues.length * MT.PENALTY).toFixed(2)} FAR</text>` : "";
+    return s + tag + `</svg>`;
+  }
+  document.querySelectorAll(".mini").forEach((el) => { el.innerHTML = svg(el.dataset.example); });
+
+  // highlight the rule you arrived from (rules.html#upper etc.)
+  const hit = location.hash && document.querySelector(location.hash);
+  if (hit && hit.classList.contains("rule")) hit.classList.add("focus");
+})();
+</script>
+</body>
+</html>

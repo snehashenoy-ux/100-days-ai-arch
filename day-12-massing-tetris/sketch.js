@@ -106,7 +106,7 @@
     used++;
     if (issues.length) {
       violations += issues.length;
-      for (const i of issues) addLog(`#${used} ${PROGRAMMES[cur.prog].label} ${MT.MESSAGES[i]} −${MT.PENALTY.toFixed(2)}`, "bad");
+      for (const i of issues) addLog(`#${used} ${PROGRAMMES[cur.prog].label} ${MT.MESSAGES[i]} −${MT.PENALTY.toFixed(2)}`, "bad", i);
       flashT = shakeT = now();
       beep(90, 0.25, "square", 0.07, 55);
     } else {
@@ -150,7 +150,8 @@
       <p>${sub}</p>
       <p class="final"><span>${s.total.toFixed(2)}</span> / ${MT.TARGET_FAR.toFixed(2)} FAR</p>
       <p class="small">built ${s.far.toFixed(2)} · floor plates +${s.bonus.toFixed(2)} · rules −${s.penalty.toFixed(2)}</p>
-      <button type="button" class="btn" data-act="start">Play again (R)</button>`, "end");
+      <button type="button" class="btn" data-act="start">Play again (R)</button>
+      <a class="rules-link" href="rules.html">Not sure what went wrong? Rules explained →</a>`, "end");
     $("next-grid").innerHTML = "";
     $("next-label").textContent = "—";
     $("next-label").style.color = "";
@@ -181,10 +182,13 @@
     if (act === "resume") togglePause();
   });
 
-  function addLog(text, kind) {
-    logItems.unshift({ text, kind });
+  // Rule-break lines link to the matching rule on the rules page (opens in a new tab; the game auto-pauses).
+  function addLog(text, kind, rule) {
+    logItems.unshift({ text, kind, rule });
     logItems.length = Math.min(logItems.length, 40);
-    $("log").innerHTML = logItems.slice(0, 7).map((l) => `<li class="${l.kind}">${l.text}</li>`).join("");
+    $("log").innerHTML = logItems.slice(0, 7).map((l) => l.rule
+      ? `<li class="${l.kind}"><a href="rules.html#${l.rule}" target="_blank" rel="noopener" title="What does this mean?">${l.text}<span class="why">why?</span></a></li>`
+      : `<li class="${l.kind}">${l.text}</li>`).join("");
   }
 
   const METER_MAX = 7;

@@ -2,7 +2,7 @@
 
 **Zoning, but make it Tetris.** Programme blocks fall onto a site drawn in section. Stack retail, office and housing inside the setbacks, the 8-floor height limit and the sky-exposure plane, and try to reach **FAR 5.0 in 30 pieces**.
 
-▶ **Play:** https://snehashenoy-ux.github.io/play/massing-tetris/
+▶ **Play:** https://snehashenoy-ux.github.io/play/massing-tetris/ · **Rules:** https://snehashenoy-ux.github.io/play/massing-tetris/rules.html
 
 ## Rules
 
@@ -31,6 +31,7 @@ Then open http://localhost:8712.
 
 ```plain text
 index.html   # page, HUD, overlay, touch pad; p5.js 1.11.1 from cdnjs
+rules.html   # how to play: every rule with a section diagram; log lines link here
 rules.js     # site, envelope, programme rules, scoring (MT)
 sketch.js    # game loop, input, drawing (p5 instance mode)
 style.css    # same blueprint ink as the website
