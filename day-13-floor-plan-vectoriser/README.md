@@ -4,6 +4,8 @@ A 1920s scanned floor plan in, wall vectors out. OpenCV keeps only the walls, Ho
 
 ![overlay](out/overlay.png)
 
+▶ **Reel:** [`media/reel.mp4`](media/reel.mp4) (9:16, 17 s). The six stages morph into each other, printed like a risograph poster.
+
 ## Pipeline
 
 ![steps](out/steps.png)
@@ -32,6 +34,8 @@ Options: `--min-thick` (thinnest wall, px), `--min-len` (shortest straight run, 
 |---|---|
 | `vectorise.py` | CLI: runs the pipeline and writes everything in `out/` |
 | `steps.py` | One function per stage |
+| `make_reel.py` | Renders the reel: each transition is the real operation (threshold sweep, growing kernel, erosion, Hough lines drawing in) |
+| `media/reel.mp4`, `media/reel_cover.jpg` | The reel and its cover |
 | `plans/gaylord_apartments.png` | Input: typical floor plan, Gaylord Apartments, Los Angeles. Walker and Eisen, architects (built 1924). Source: [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search=floor+plans&title=Special%3AMediaSearch&type=image) |
 | `out/walls.svg` | Plan underneath, walls (red) and columns (blue) on top |
 | `out/walls_only.svg` | Just the vectors |

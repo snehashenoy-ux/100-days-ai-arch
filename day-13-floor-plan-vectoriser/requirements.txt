@@ -3,3 +3,5 @@ numpy
 scikit-image
 svgwrite
 matplotlib
+pillow
+imageio-ffmpeg
