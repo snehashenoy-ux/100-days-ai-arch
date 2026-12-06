@@ -9,7 +9,7 @@ Built with Claude Code from a list of small asks, one step at a time, with a che
 5. **Rules check on lock:** setback, envelope, retail on ground, housing off ground. Each violation → penalty, flash, log line.
 6. **HUD:** FAR live vs target, pieces left (30), violations count. End screen with final FAR, a one-line verdict and R to restart.
 7. **Juice:** short WebAudio blips (no p5.sound), a screen shake on violation, floor labels GF–7F.
-8. **Host** on the website at `play/massing-tetris/`, plus on-screen buttons for phones.
+8. **Host** with GitHub Pages straight from this repo (the website card links here), plus on-screen buttons for phones.
 
 ## Where the plan changed while building
 

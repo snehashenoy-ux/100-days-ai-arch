@@ -2,7 +2,7 @@
 
 **Zoning, but make it Tetris.** Programme blocks fall onto a site drawn in section. Stack retail, office and housing inside the setbacks, the 8-floor height limit and the sky-exposure plane, and try to reach **FAR 5.0 in 30 pieces**.
 
-▶ **Play:** https://snehashenoy-ux.github.io/play/massing-tetris/ · **Rules:** https://snehashenoy-ux.github.io/play/massing-tetris/rules.html
+▶ **Play:** https://snehashenoy-ux.github.io/100-days-ai-arch/day-12-massing-tetris/ · **Rules:** https://snehashenoy-ux.github.io/100-days-ai-arch/day-12-massing-tetris/rules.html
 
 ## Rules
 
