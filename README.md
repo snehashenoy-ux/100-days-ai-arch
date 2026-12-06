@@ -13,3 +13,4 @@ One AI-for-architecture project a day: tools, models, apps and experiments in co
 | 06 | [Prompt → Pavilion](day-06-prompt-to-pavilion/) | Python · Ollama (qwen2.5) · pydantic · Grasshopper · Rhino 8 |
 | 07 | [Website v0](day-07-website/) · [live](https://snehashenoy-ux.github.io) | HTML · CSS · JS · GitHub Pages |
 | 08 | [Competition Brief Parser](day-08-competition-brief-parser/) | Python · pypdf · Ollama (qwen2.5) · pydantic · pandas · matplotlib |
+| 09 | [Sun Hours + AI Advisor](day-09-sun-hours-advisor/) | Python · ladybug-core · NumPy ray casting · Ollama (qwen2.5) · Grasshopper + Ladybug · Rhino 8 |

@@ -1,0 +1,5 @@
+ladybug-core
+numpy
+pillow
+rhino3dm
+imageio-ffmpeg
