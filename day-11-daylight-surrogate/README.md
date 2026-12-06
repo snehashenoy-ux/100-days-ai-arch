@@ -1,7 +1,9 @@
 # Day 11 · Daylight Surrogate MLP
 
 A tiny neural network that predicts **courtyard sun on a Barcelona Eixample block** from its four wing heights,
-trained on 800 sun simulations. It replaces a 2.5 s simulation with a 0.4 µs prediction.
+trained on 800 sun simulations. It replaces a 2.5 s simulation with a 0.2 µs prediction.
+
+[▶ 19 s reel](media/reel.mp4)
 
 ![Predicted vs simulated](media/pred_vs_sim.png)
 
@@ -21,7 +23,7 @@ trained on 800 sun simulations. It replaces a 2.5 s simulation with a 0.4 µs pr
 | One massing, Day 09 engine (Ladybug method) | 2.5 s |
 | One massing, Day 11 fast engine (same result) | 0.28 s |
 | **10,000 massings, simulation** | **≈7 hours** |
-| **10,000 massings, network** | **≈4 ms** |
+| **10,000 massings, network** | **≈2 ms** |
 
 **Sanity check on Day 09's logged pairs:** the 22 massings the LLM advisor tried (before and after each suggestion) are
 predicted to within **0.78 % points** on average.
@@ -32,6 +34,7 @@ predicted to within **0.78 % points** on average.
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python make_dataset.py --n 800 --workers 8   # → data/samples.csv (~30 s on 8 cores)
 .venv/bin/python train.py                              # → model.pt, results.json, media/*
+.venv/bin/python make_reel.py                          # → media/reel.mp4 (9:16, ~1 min)
 ```
 
 `make_dataset.py` imports Day 09's `massing.py` and `sun.py` (no copy), so the geometry and sun positions are
@@ -73,8 +76,10 @@ stopped if it crashes.
 ```plain text
 make_dataset.py     # random massings → Day 09 sun engine → data/samples.csv (+ the fast ray test)
 train.py            # baseline, MLP (MPS + CPU), charts, speed test, Day 09 check
+make_reel.py        # 19 s 9:16 reel from the data, model and results
+caption.md          # post caption for the reel
 data/samples.csv    # 800 rows: 4 heights, 2 outputs, GFA, seconds (seconds are noisy: early rows ran under contention)
 model.pt            # weights + scaler stats
 results.json        # every number in this README
-media/              # pred_vs_sim.png, hist.png, loss.png, d11.jpg
+media/              # pred_vs_sim.png, hist.png, loss.png, d11.jpg, reel.mp4, reel_cover.jpg
 ```
