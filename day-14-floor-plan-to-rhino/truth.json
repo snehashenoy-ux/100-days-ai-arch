@@ -1,0 +1,9 @@
+{"_note": "Room types read by eye from the scan at 3x zoom, keyed by room id from rooms.py (seed_px=9). OTHER = shafts, tiled terraces and slivers; not scored.",
+ "1":"LIVING","2":"STAIR","3":"LIVING","4":"CORRIDOR","5":"HALL","6":"CLOSET","7":"HALL","8":"CLOSET","9":"BATH","10":"HALL",
+ "11":"BED","12":"LIVING","13":"CLOSET","14":"BATH","15":"ELEVATOR","16":"BATH","17":"CLOSET","18":"KITCHEN","19":"LIVING","20":"CLOSET",
+ "21":"BATH","22":"LIVING","23":"KITCHEN","24":"LIVING","25":"KITCHEN","26":"HALL","27":"KITCHEN","28":"HALL","29":"LIVING","30":"BED",
+ "31":"LIVING","32":"DINING","33":"DINING","34":"BED","35":"BED","36":"BATH","37":"STAIR","38":"LIVING","39":"BATH","40":"KITCHEN",
+ "41":"BATH","42":"CLOSET","43":"CLOSET","44":"STAIR","45":"HALL","46":"HALL","47":"OTHER","48":"HALL","49":"CLOSET","50":"HALL",
+ "51":"CLOSET","52":"OTHER","53":"OTHER","54":"HALL","55":"HALL","56":"HALL","57":"HALL","58":"KITCHEN","59":"CLOSET","60":"CLOSET",
+ "61":"LIVING","62":"LIVING","63":"LIVING","64":"KITCHEN","65":"BED","66":"CLOSET","67":"BED","68":"LIVING","69":"CLOSET","70":"BATH",
+ "71":"KITCHEN","72":"LIVING","73":"HALL","74":"BATH","75":"DINING","76":"DINING"}
