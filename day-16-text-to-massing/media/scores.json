@@ -1,0 +1,79 @@
+{
+ "v1": [
+  [
+   "floors 4"
+  ],
+  [
+   "not slender 35x28"
+  ],
+  [],
+  [
+   "shape bar",
+   "floors 4"
+  ],
+  [],
+  [
+   "floors 9",
+   "all sides"
+  ],
+  [],
+  [],
+  [],
+  [
+   "all sides"
+  ]
+ ],
+ "v2": [
+  [],
+  [
+   "not slender 30x20"
+  ],
+  [],
+  [
+   "setbacks added"
+  ],
+  [
+   "setbacks added"
+  ],
+  [],
+  [],
+  [],
+  [
+   "setbacks added"
+  ],
+  [
+   "shape bar"
+  ]
+ ],
+ "v3": [
+  [],
+  [
+   "setbacks added",
+   "not slender 30x18"
+  ],
+  [],
+  [
+   "shape bar"
+  ],
+  [],
+  [],
+  [],
+  [],
+  [
+   "setbacks added"
+  ],
+  []
+ ],
+ "v3+guard": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ]
+}

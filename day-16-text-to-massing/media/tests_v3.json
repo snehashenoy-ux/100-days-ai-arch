@@ -1,0 +1,272 @@
+[
+ {
+  "prompt": "mid-rise, stepped terraces facing south, central courtyard",
+  "seconds": 7.5,
+  "params": {
+   "reason": "Mid-rise building with stepped terraces and a central courtyard, facing south.",
+   "shape": "courtyard",
+   "floors": 5,
+   "length_m": 40.0,
+   "width_m": 20.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.3,
+   "facing": "S",
+   "setback_every": 1,
+   "setback_m": 2.0,
+   "setback_all_sides": false
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 5,
+   "height_m": 16.0,
+   "gfa_m2": 2056,
+   "footprint_m": [
+    40.0,
+    20.0
+   ]
+  }
+ },
+ {
+  "prompt": "slender residential tower on a corner plot",
+  "seconds": 5.3,
+  "params": {
+   "reason": "The description specifies a slender residential tower on a corner plot.",
+   "shape": "tower",
+   "floors": 20,
+   "length_m": 30.0,
+   "width_m": 18.0,
+   "wing_depth_m": 14.0,
+   "courtyard_ratio": 0.0,
+   "facing": "N",
+   "setback_every": 1,
+   "setback_m": 3.0,
+   "setback_all_sides": true
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 3,
+   "height_m": 9.6,
+   "gfa_m2": 936,
+   "footprint_m": [
+    30.0,
+    18.0
+   ]
+  }
+ },
+ {
+  "prompt": "long low bar, three storeys, facing the sea to the west",
+  "seconds": 5.7,
+  "params": {
+   "reason": "The description specifies a long low bar with three storeys and states it faces the sea to the west.",
+   "shape": "bar",
+   "floors": 3,
+   "length_m": 60.0,
+   "width_m": 14.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.0,
+   "facing": "W",
+   "setback_every": 0,
+   "setback_m": 0.0,
+   "setback_all_sides": false
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 3,
+   "height_m": 9.6,
+   "gfa_m2": 2520,
+   "footprint_m": [
+    14.0,
+    60.0
+   ]
+  }
+ },
+ {
+  "prompt": "Barcelona perimeter block, 7 floors",
+  "seconds": 5.3,
+  "params": {
+   "reason": "The description specifies a Barcelona perimeter block with 7 floors.",
+   "shape": "bar",
+   "floors": 7,
+   "length_m": 110.0,
+   "width_m": 110.0,
+   "wing_depth_m": 16.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 0,
+   "setback_m": 0.0,
+   "setback_all_sides": false
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 7,
+   "height_m": 22.4,
+   "gfa_m2": 84700,
+   "footprint_m": [
+    110.0,
+    110.0
+   ]
+  }
+ },
+ {
+  "prompt": "U-shaped school around a playground that opens to the east",
+  "seconds": 6.1,
+  "params": {
+   "reason": "The description specifies an U-shaped building with wings around a central void (playground) and facing the east.",
+   "shape": "U",
+   "floors": 5,
+   "length_m": 60.0,
+   "width_m": 30.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.3,
+   "facing": "E",
+   "setback_every": 0,
+   "setback_m": 0.0,
+   "setback_all_sides": false
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 5,
+   "height_m": 16.0,
+   "gfa_m2": 5760,
+   "footprint_m": [
+    30.0,
+    60.0
+   ]
+  }
+ },
+ {
+  "prompt": "ziggurat office building, 12 floors",
+  "seconds": 6.3,
+  "params": {
+   "reason": "The description specifies a ziggurat-style office building with 12 floors.",
+   "shape": "tower",
+   "floors": 12,
+   "length_m": 30.0,
+   "width_m": 30.0,
+   "wing_depth_m": 20.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 1,
+   "setback_m": 2.0,
+   "setback_all_sides": true
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 7,
+   "height_m": 22.4,
+   "gfa_m2": 2716,
+   "footprint_m": [
+    30.0,
+    30.0
+   ]
+  }
+ },
+ {
+  "prompt": "small two-storey house",
+  "seconds": 5.4,
+  "params": {
+   "reason": "The description specifies a small building with exactly two floors.",
+   "shape": "bar",
+   "floors": 2,
+   "length_m": 12.0,
+   "width_m": 9.0,
+   "wing_depth_m": 10.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 0,
+   "setback_m": 0.0,
+   "setback_all_sides": false
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 2,
+   "height_m": 6.4,
+   "gfa_m2": 216,
+   "footprint_m": [
+    12.0,
+    9.0
+   ]
+  }
+ },
+ {
+  "prompt": "L-shaped housing wrapping a garden to the north",
+  "seconds": 5.7,
+  "params": {
+   "reason": "The description indicates an L-shaped building with wings around a central void facing north.",
+   "shape": "L",
+   "floors": 3,
+   "length_m": 40.0,
+   "width_m": 25.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.3,
+   "facing": "N",
+   "setback_every": 0,
+   "setback_m": 0.0,
+   "setback_all_sides": false
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 3,
+   "height_m": 9.6,
+   "gfa_m2": 1846,
+   "footprint_m": [
+    40.0,
+    25.0
+   ]
+  }
+ },
+ {
+  "prompt": "40-storey skyscraper",
+  "seconds": 5.5,
+  "params": {
+   "reason": "The description specifies a number of floors, which is exactly 40.",
+   "shape": "tower",
+   "floors": 40,
+   "length_m": 30.0,
+   "width_m": 30.0,
+   "wing_depth_m": 16.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 1,
+   "setback_m": 2.0,
+   "setback_all_sides": true
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 7,
+   "height_m": 22.4,
+   "gfa_m2": 2716,
+   "footprint_m": [
+    30.0,
+    30.0
+   ]
+  }
+ },
+ {
+  "prompt": "a building like a wedding cake",
+  "seconds": 5.7,
+  "params": {
+   "reason": "The description states the building is like a wedding cake, which implies stepped or tiered levels.",
+   "shape": "tower",
+   "floors": 16,
+   "length_m": 30.0,
+   "width_m": 30.0,
+   "wing_depth_m": 20.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 1,
+   "setback_m": 2.0,
+   "setback_all_sides": true
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 7,
+   "height_m": 22.4,
+   "gfa_m2": 2716,
+   "footprint_m": [
+    30.0,
+    30.0
+   ]
+  }
+ }
+]

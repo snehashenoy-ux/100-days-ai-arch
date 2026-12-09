@@ -1,0 +1,5 @@
+ghhops-server
+flask
+ollama
+pydantic
+rhino3dm

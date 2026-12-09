@@ -1,0 +1,391 @@
+{
+ "model": "qwen2.5:7b",
+ "items": [
+  {
+   "prompt": "mid-rise, stepped terraces facing south, central courtyard",
+   "seconds": 5.8,
+   "params": {
+    "reason": "Mid-rise building with stepped terraces and a central courtyard, facing south.",
+    "shape": "courtyard",
+    "floors": 5,
+    "length_m": 40.0,
+    "width_m": 20.0,
+    "wing_depth_m": 12.0,
+    "courtyard_ratio": 0.3,
+    "facing": "S",
+    "setback_every": 1,
+    "setback_m": 2.0,
+    "setback_all_sides": false
+   },
+   "notes": [],
+   "stats": {
+    "floors": 5,
+    "height_m": 16.0,
+    "gfa_m2": 2056,
+    "footprint_m": [
+     40.0,
+     20.0
+    ]
+   },
+   "floors": [
+    [
+     [
+      0.0,
+      -10.0,
+      40.0,
+      -4.0
+     ],
+     [
+      0.0,
+      4.0,
+      40.0,
+      10.0
+     ],
+     [
+      0.0,
+      -4.0,
+      6.0,
+      4.0
+     ],
+     [
+      34.0,
+      -4.0,
+      40.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      -8.0,
+      40.0,
+      -4.0
+     ],
+     [
+      0.0,
+      4.0,
+      40.0,
+      10.0
+     ],
+     [
+      0.0,
+      -4.0,
+      6.0,
+      4.0
+     ],
+     [
+      34.0,
+      -4.0,
+      40.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      4.0,
+      40.0,
+      10.0
+     ],
+     [
+      0.0,
+      -4.0,
+      6.0,
+      4.0
+     ],
+     [
+      34.0,
+      -4.0,
+      40.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      4.0,
+      40.0,
+      10.0
+     ],
+     [
+      0.0,
+      -4.0,
+      6.0,
+      4.0
+     ],
+     [
+      34.0,
+      -4.0,
+      40.0,
+      4.0
+     ]
+    ],
+    [
+     [
+      0.0,
+      4.0,
+      40.0,
+      10.0
+     ],
+     [
+      0.0,
+      -2.0,
+      6.0,
+      4.0
+     ],
+     [
+      34.0,
+      -2.0,
+      40.0,
+      4.0
+     ]
+    ]
+   ]
+  },
+  {
+   "prompt": "slender residential tower on a corner plot",
+   "seconds": 5.5,
+   "params": {
+    "reason": "The description specifies a slender residential tower on a corner plot.",
+    "shape": "tower",
+    "floors": 20,
+    "length_m": 20.0,
+    "width_m": 18.0,
+    "wing_depth_m": 14.0,
+    "courtyard_ratio": 0.0,
+    "facing": "N",
+    "setback_every": 0,
+    "setback_m": 0.0,
+    "setback_all_sides": false
+   },
+   "notes": [
+    "setbacks removed (not asked for)",
+    "slender: 30x18\u219220x18"
+   ],
+   "stats": {
+    "floors": 20,
+    "height_m": 64.0,
+    "gfa_m2": 7200,
+    "footprint_m": [
+     20.0,
+     18.0
+    ]
+   },
+   "floors": [
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ],
+    [
+     [
+      68.0,
+      -9.0,
+      88.0,
+      9.0
+     ]
+    ]
+   ]
+  },
+  {
+   "prompt": "long low bar, three storeys, facing the sea to the west",
+   "seconds": 5.9,
+   "params": {
+    "reason": "The description specifies a long low bar with three storeys and states it faces the sea to the west.",
+    "shape": "bar",
+    "floors": 3,
+    "length_m": 60.0,
+    "width_m": 14.0,
+    "wing_depth_m": 12.0,
+    "courtyard_ratio": 0.0,
+    "facing": "W",
+    "setback_every": 0,
+    "setback_m": 0.0,
+    "setback_all_sides": false
+   },
+   "notes": [],
+   "stats": {
+    "floors": 3,
+    "height_m": 9.6,
+    "gfa_m2": 2520,
+    "footprint_m": [
+     14.0,
+     60.0
+    ]
+   },
+   "floors": [
+    [
+     [
+      116.0,
+      -30.0,
+      130.0,
+      30.0
+     ]
+    ],
+    [
+     [
+      116.0,
+      -30.0,
+      130.0,
+      30.0
+     ]
+    ],
+    [
+     [
+      116.0,
+      -30.0,
+      130.0,
+      30.0
+     ]
+    ]
+   ]
+  }
+ ]
+}

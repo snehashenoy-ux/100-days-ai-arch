@@ -20,3 +20,4 @@ One AI-for-architecture project a day: tools, models, apps and experiments in co
 | 13 | [Floor Plan Vectoriser (1/2)](day-13-floor-plan-vectoriser/) | Python · OpenCV · scikit-image · svgwrite |
 | 14 | [Floor Plan → Rhino (2/2)](day-14-floor-plan-to-rhino/) | Python · OpenCV watershed · ezdxf · easyocr · Ollama (qwen2.5) · pydantic · Rhino 8 |
 | 15 | [LLM inside Grasshopper](day-15-llm-hops/) | Python · Flask · ghhops-server · Ollama (qwen2.5) · Grasshopper Hops |
+| 16 | [Text → Massing](day-16-text-to-massing/) | Python · Ollama (qwen2.5) · pydantic · ghhops-server · rhino3dm · Grasshopper Hops |

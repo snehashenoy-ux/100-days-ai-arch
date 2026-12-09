@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+frames/
+.DS_Store
+*.ghbak
+frames_edits/

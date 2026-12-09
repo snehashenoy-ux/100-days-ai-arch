@@ -1,0 +1,267 @@
+[
+ {
+  "prompt": "mid-rise, stepped terraces facing south, central courtyard",
+  "seconds": 5.4,
+  "params": {
+   "reason": "Mid-rise building with a stepped terrace design that faces south and features a central courtyard.",
+   "shape": "courtyard",
+   "floors": 4,
+   "length_m": 60.0,
+   "width_m": 60.0,
+   "wing_depth_m": 20.0,
+   "courtyard_ratio": 0.5,
+   "facing": "S",
+   "setback_every": 1,
+   "setback_m": 3.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 4,
+   "height_m": 12.8,
+   "gfa_m2": 6129,
+   "footprint_m": [
+    60.0,
+    60.0
+   ]
+  }
+ },
+ {
+  "prompt": "slender residential tower on a corner plot",
+  "seconds": 6.0,
+  "params": {
+   "reason": "The description indicates a slender residential tower that occupies a corner plot, which suggests it will have a compact footprint with length and width both under 40 meters.",
+   "shape": "tower",
+   "floors": 16,
+   "length_m": 35.0,
+   "width_m": 28.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 16,
+   "height_m": 51.2,
+   "gfa_m2": 15680,
+   "footprint_m": [
+    35.0,
+    28.0
+   ]
+  }
+ },
+ {
+  "prompt": "long low bar, three storeys, facing the sea to the west",
+  "seconds": 5.7,
+  "params": {
+   "reason": "The description indicates a long and thin building with a length-to-width ratio typical of a bar shape, at three floors which is considered low-rise, and it faces the western side of the sea.",
+   "shape": "bar",
+   "floors": 3,
+   "length_m": 60.0,
+   "width_m": 14.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.0,
+   "facing": "W",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 3,
+   "height_m": 9.6,
+   "gfa_m2": 2520,
+   "footprint_m": [
+    14.0,
+    60.0
+   ]
+  }
+ },
+ {
+  "prompt": "Barcelona perimeter block, 7 floors",
+  "seconds": 5.4,
+  "params": {
+   "reason": "The building is described as a Barcelona perimeter block with 7 floors, which falls into the mid-rise category.",
+   "shape": "bar",
+   "floors": 4,
+   "length_m": 60.0,
+   "width_m": 60.0,
+   "wing_depth_m": 14.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 4,
+   "height_m": 12.8,
+   "gfa_m2": 14400,
+   "footprint_m": [
+    60.0,
+    60.0
+   ]
+  }
+ },
+ {
+  "prompt": "U-shaped school around a playground that opens to the east",
+  "seconds": 5.6,
+  "params": {
+   "reason": "The U-shape allows for an open courtyard facing the eastern side, providing natural light and ventilation during morning hours.",
+   "shape": "U",
+   "floors": 2,
+   "length_m": 50.0,
+   "width_m": 30.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.4,
+   "facing": "E",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 2,
+   "height_m": 6.4,
+   "gfa_m2": 2064,
+   "footprint_m": [
+    30.0,
+    50.0
+   ]
+  }
+ },
+ {
+  "prompt": "ziggurat office building, 12 floors",
+  "seconds": 5.7,
+  "params": {
+   "reason": "The ziggurat design with a stepped setback every few floors is typical for modern office buildings to maximize natural light and provide aesthetic appeal.",
+   "shape": "bar",
+   "floors": 9,
+   "length_m": 60.0,
+   "width_m": 35.0,
+   "wing_depth_m": 20.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 3,
+   "setback_m": 4.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 9,
+   "height_m": 28.8,
+   "gfa_m2": 16740,
+   "footprint_m": [
+    60.0,
+    35.0
+   ]
+  }
+ },
+ {
+  "prompt": "small two-storey house",
+  "seconds": 5.0,
+  "params": {
+   "reason": "Small two-storey house typically has a low-rise structure with minimal setbacks.",
+   "shape": "bar",
+   "floors": 2,
+   "length_m": 10.0,
+   "width_m": 8.0,
+   "wing_depth_m": 8.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [
+   "width_m 5\u21928",
+   "wing_depth_m 3\u21928"
+  ],
+  "stats": {
+   "floors": 2,
+   "height_m": 6.4,
+   "gfa_m2": 160,
+   "footprint_m": [
+    10.0,
+    8.0
+   ]
+  }
+ },
+ {
+  "prompt": "L-shaped housing wrapping a garden to the north",
+  "seconds": 5.5,
+  "params": {
+   "reason": "The description indicates an L-shaped building with wings around a central void (garden) facing north.",
+   "shape": "L",
+   "floors": 4,
+   "length_m": 60.0,
+   "width_m": 50.0,
+   "wing_depth_m": 12.0,
+   "courtyard_ratio": 0.5,
+   "facing": "N",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 4,
+   "height_m": 12.8,
+   "gfa_m2": 4704,
+   "footprint_m": [
+    60.0,
+    50.0
+   ]
+  }
+ },
+ {
+  "prompt": "40-storey skyscraper",
+  "seconds": 5.2,
+  "params": {
+   "reason": "Given the description of a 40-storey building, it is classified as a tower with floors at 3.2 meters each.",
+   "shape": "tower",
+   "floors": 40,
+   "length_m": 35.0,
+   "width_m": 35.0,
+   "wing_depth_m": 8.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 0,
+   "setback_m": 0.0
+  },
+  "clamped": [
+   "wing_depth_m 0\u21928"
+  ],
+  "stats": {
+   "floors": 40,
+   "height_m": 128.0,
+   "gfa_m2": 49000,
+   "footprint_m": [
+    35.0,
+    35.0
+   ]
+  }
+ },
+ {
+  "prompt": "a building like a wedding cake",
+  "seconds": 5.7,
+  "params": {
+   "reason": "The description 'like a wedding cake' suggests a stepped or ziggurat form with setbacks that create a tiered appearance.",
+   "shape": "tower",
+   "floors": 16,
+   "length_m": 30.0,
+   "width_m": 30.0,
+   "wing_depth_m": 20.0,
+   "courtyard_ratio": 0.0,
+   "facing": "S",
+   "setback_every": 1,
+   "setback_m": 3.0
+  },
+  "clamped": [],
+  "stats": {
+   "floors": 10,
+   "height_m": 32.0,
+   "gfa_m2": 4950,
+   "footprint_m": [
+    30.0,
+    30.0
+   ]
+  }
+ }
+]
