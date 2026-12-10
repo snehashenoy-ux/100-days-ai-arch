@@ -1,0 +1,7 @@
+data/
+frames/
+.DS_Store
+*.toe.*
+Backup/
+.venv/
+takes/
