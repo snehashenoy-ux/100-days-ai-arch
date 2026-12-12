@@ -4,3 +4,4 @@ out/answer.json
 __pycache__/
 .DS_Store
 source/*.pdf
+source/uk/*.pdf
