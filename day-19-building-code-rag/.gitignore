@@ -1,0 +1,6 @@
+.venv/
+db/
+out/answer.json
+__pycache__/
+.DS_Store
+source/*.pdf

@@ -22,3 +22,5 @@ One AI-for-architecture project a day: tools, models, apps and experiments in co
 | 15 | [LLM inside Grasshopper](day-15-llm-hops/) | Python · Flask · ghhops-server · Ollama (qwen2.5) · Grasshopper Hops |
 | 16 | [Text → Massing](day-16-text-to-massing/) | Python · Ollama (qwen2.5) · pydantic · ghhops-server · rhino3dm · Grasshopper Hops |
 | 17 | [Stir a Photo with Your Finger](day-17-point-cloud-td/) | TouchDesigner · MediaPipe · GLSL · Python |
+| 18 | [Green View Index](day-18-green-view-index/) | Python · SegFormer (ADE20K) · PyTorch · Pillow |
+| 19 | [Ask the Building Code](day-19-building-code-rag/) | Python · Ollama (nomic-embed-text, qwen2.5) · ChromaDB · PyMuPDF · Streamlit |
