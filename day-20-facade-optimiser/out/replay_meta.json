@@ -1,0 +1,91 @@
+{
+ "generations": [
+  {
+   "gen": 0,
+   "best_id": "g0",
+   "best_fitness": 0.02513,
+   "mean_fitness": 0.009184333333333333,
+   "evaluated": 60
+  },
+  {
+   "gen": 1,
+   "best_id": "g1",
+   "best_fitness": 0.02283,
+   "mean_fitness": 0.009970909090909091,
+   "evaluated": 93
+  },
+  {
+   "gen": 2,
+   "best_id": "g2",
+   "best_fitness": 0.02132,
+   "mean_fitness": 0.010437058823529412,
+   "evaluated": 127
+  },
+  {
+   "gen": 3,
+   "best_id": "g3",
+   "best_fitness": 0.0204,
+   "mean_fitness": 0.010766666666666667,
+   "evaluated": 160
+  },
+  {
+   "gen": 4,
+   "best_id": "g4",
+   "best_fitness": 0.02067,
+   "mean_fitness": 0.011113235294117648,
+   "evaluated": 194
+  },
+  {
+   "gen": 5,
+   "best_id": "g5",
+   "best_fitness": 0.01887,
+   "mean_fitness": 0.011552121212121211,
+   "evaluated": 227
+  },
+  {
+   "gen": 6,
+   "best_id": "g6",
+   "best_fitness": 0.02011,
+   "mean_fitness": 0.012460882352941178,
+   "evaluated": 261
+  },
+  {
+   "gen": 7,
+   "best_id": "g7",
+   "best_fitness": 0.0233,
+   "mean_fitness": 0.013153030303030304,
+   "evaluated": 294
+  },
+  {
+   "gen": 8,
+   "best_id": "g8",
+   "best_fitness": 0.02397,
+   "mean_fitness": 0.012445882352941176,
+   "evaluated": 328
+  },
+  {
+   "gen": 9,
+   "best_id": "g9",
+   "best_fitness": 0.02513,
+   "mean_fitness": 0.013945151515151515,
+   "evaluated": 361
+  }
+ ],
+ "random_ids": [
+  "r0",
+  "r1",
+  "r2",
+  "r3",
+  "r4",
+  "r5",
+  "r6",
+  "r7",
+  "r8",
+  "r9",
+  "r10",
+  "r11"
+ ],
+ "start_fitness": 0.01015,
+ "best_index": 55,
+ "evaluations": 361
+}
