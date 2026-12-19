@@ -1,0 +1,172 @@
+{
+ "round": 1,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "seconds": 42.2,
+ "temperature": 0.3,
+ "repeat": false,
+ "map": "y  6.5 111111111...2222222.\ny  6.0 111111111...2222222.\ny  5.5 #########LL.2222222.\ny  5.0 #########LL.2222222.\ny  4.5 #########LL.2222222.\ny  4.0 #########LL.2222222.\ny  3.5 #########LLH###2222.\ny  3.0 LLLLLLLLLLLHHHH.....\ny  2.5 LLLLLLLLLLL####K....\ny  2.0 LLLLLLLLLLL####K....\ny  1.5 LLLLLLLLLLL####K....\ny  1.0 LLLLLLLLLLL####K....\ny  0.5 LLLLLLLLLLLKKKKK....\ny  0.0 LLLLLLLLLLLKKKKK....\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "thinking": "Adjust room sizes and positions to meet area requirements, avoid overlaps, and fill more of the flat.",
+  "rooms": [
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 5.6,
+    "h": 6.0
+   },
+   {
+    "name": "kitchen",
+    "x": 5.7,
+    "y": 0.0,
+    "w": 2.3,
+    "h": 3.0
+   },
+   {
+    "name": "bed1",
+    "x": 0.0,
+    "y": 3.5,
+    "w": 4.7,
+    "h": 3.5
+   },
+   {
+    "name": "bed2",
+    "x": 6.0,
+    "y": 3.5,
+    "w": 3.3,
+    "h": 3.5
+   },
+   {
+    "name": "bath",
+    "x": 1.8,
+    "y": 4.2,
+    "w": 2.0,
+    "h": 2.0
+   },
+   {
+    "name": "hall",
+    "x": 5.7,
+    "y": 0.9,
+    "w": 1.8,
+    "h": 3.0
+   }
+  ]
+ },
+ "problems": [
+  {
+   "kind": "overlap",
+   "rooms": [
+    "living",
+    "bed1"
+   ],
+   "message": "living and bed1 overlap by 11.8 m² (x 0.0–4.7, y 3.5–6.0).",
+   "amount": 11.75
+  },
+  {
+   "kind": "overlap",
+   "rooms": [
+    "living",
+    "bath"
+   ],
+   "message": "living and bath overlap by 3.6 m² (x 1.8–3.8, y 4.2–6.0).",
+   "amount": 3.599999999999999
+  },
+  {
+   "kind": "overlap",
+   "rooms": [
+    "kitchen",
+    "hall"
+   ],
+   "message": "kitchen and hall overlap by 3.8 m² (x 5.7–7.5, y 0.9–3.0).",
+   "amount": 3.78
+  },
+  {
+   "kind": "overlap",
+   "rooms": [
+    "bed1",
+    "bath"
+   ],
+   "message": "bed1 and bath overlap by 4.0 m² (x 1.8–3.8, y 4.2–6.2).",
+   "amount": 3.9999999999999996
+  },
+  {
+   "kind": "overlap",
+   "rooms": [
+    "bed2",
+    "hall"
+   ],
+   "message": "bed2 and hall overlap by 0.6 m² (x 6.0–7.5, y 3.5–3.9).",
+   "amount": 0.5999999999999999
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "kitchen"
+   ],
+   "message": "kitchen is 6.9 m², needs at least 8 m².",
+   "amount": 1.1000000000000005
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "kitchen",
+    "living"
+   ],
+   "message": "kitchen (x 5.7–8.0, y 0.0–3.0) and living (x 0.0–5.6, y 0.0–6.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "living"
+   ],
+   "message": "hall (x 5.7–7.5, y 0.9–3.9) and living (x 0.0–5.6, y 0.0–6.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed1"
+   ],
+   "message": "hall (x 5.7–7.5, y 0.9–3.9) and bed1 (x 0.0–4.7, y 3.5–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed2"
+   ],
+   "message": "hall (x 5.7–7.5, y 0.9–3.9) and bed2 (x 6.0–9.3, y 3.5–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 5.7–7.5, y 0.9–3.9) and bath (x 1.8–3.8, y 4.2–6.2) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "entrance",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall (x 5.7–7.5, y 0.9–3.9) touches the street side (y = 0) for 0.0 m, needs 0.9 m for the front door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "gaps",
+   "rooms": [],
+   "message": "Rooms fill 57.8 of 70 m², need 66.5. Empty: 9.7 m² at x 7.5–10.0, y 0.0–7.0; 2.5 m² at x 4.7–6.0, y 0.0–7.0.",
+   "amount": 8.730000000000018
+  }
+ ],
+ "score": 51.96,
+ "from_round": 0
+}

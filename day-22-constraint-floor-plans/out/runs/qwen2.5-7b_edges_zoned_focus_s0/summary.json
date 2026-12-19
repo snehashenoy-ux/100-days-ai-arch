@@ -1,0 +1,229 @@
+{
+ "model": "qwen2.5:7b",
+ "seed": 0,
+ "mode": "focus",
+ "temperature": 0.3,
+ "format": "edges",
+ "zoning": true,
+ "passed": false,
+ "final_score": 28.18,
+ "rounds": [
+  {
+   "round": 0,
+   "target": null,
+   "accepted": true,
+   "score": 60.88,
+   "n": 15
+  },
+  {
+   "round": 1,
+   "target": "bed2",
+   "accepted": true,
+   "score": 54.44,
+   "n": 13
+  },
+  {
+   "round": 2,
+   "target": "bed1",
+   "accepted": true,
+   "score": 48.82,
+   "n": 12
+  },
+  {
+   "round": 3,
+   "target": "bed1",
+   "accepted": true,
+   "score": 36.22,
+   "n": 11
+  },
+  {
+   "round": 4,
+   "target": "hall",
+   "accepted": false,
+   "score": 41.12,
+   "n": 12
+  },
+  {
+   "round": 5,
+   "target": "bed1",
+   "accepted": false,
+   "score": 49.52,
+   "n": 12
+  },
+  {
+   "round": 6,
+   "target": "bath",
+   "accepted": false,
+   "score": 43.22,
+   "n": 11
+  },
+  {
+   "round": 7,
+   "target": "living",
+   "accepted": false,
+   "score": 67.48,
+   "n": 16
+  },
+  {
+   "round": 8,
+   "target": "kitchen",
+   "accepted": true,
+   "score": 35.32,
+   "n": 11
+  },
+  {
+   "round": 9,
+   "target": "bed1",
+   "accepted": false,
+   "score": 41.94,
+   "n": 11
+  },
+  {
+   "round": 10,
+   "target": "hall",
+   "accepted": false,
+   "score": 37.62,
+   "n": 10
+  },
+  {
+   "round": 11,
+   "target": "bath",
+   "accepted": true,
+   "score": 28.18,
+   "n": 10
+  },
+  {
+   "round": 12,
+   "target": "bed1",
+   "accepted": false,
+   "score": 39.88,
+   "n": 10
+  },
+  {
+   "round": 13,
+   "target": "hall",
+   "accepted": false,
+   "score": 32.38,
+   "n": 10
+  },
+  {
+   "round": 14,
+   "target": "living",
+   "accepted": false,
+   "score": 59.52,
+   "n": 12
+  },
+  {
+   "round": 15,
+   "target": "kitchen",
+   "accepted": false,
+   "score": 39.68,
+   "n": 12
+  },
+  {
+   "round": 16,
+   "target": "bath",
+   "accepted": false,
+   "score": 39.66,
+   "n": 11
+  },
+  {
+   "round": 17,
+   "target": "bed1",
+   "accepted": false,
+   "score": 42.98,
+   "n": 11
+  },
+  {
+   "round": 18,
+   "target": "bed1",
+   "accepted": false,
+   "score": 45.38,
+   "n": 11
+  },
+  {
+   "round": 19,
+   "target": "bed1",
+   "accepted": false,
+   "score": 42.98,
+   "n": 11
+  },
+  {
+   "round": 20,
+   "target": "bed1",
+   "accepted": false,
+   "score": 35.74,
+   "n": 10
+  },
+  {
+   "round": 21,
+   "target": "bed1",
+   "accepted": false,
+   "score": 42.98,
+   "n": 11
+  },
+  {
+   "round": 22,
+   "target": "bed1",
+   "accepted": false,
+   "score": 37.22,
+   "n": 11
+  },
+  {
+   "round": 23,
+   "target": "bed1",
+   "accepted": false,
+   "score": 42.98,
+   "n": 11
+  },
+  {
+   "round": 24,
+   "target": "bed1",
+   "accepted": false,
+   "score": 42.98,
+   "n": 11
+  },
+  {
+   "round": 25,
+   "target": "bed1",
+   "accepted": false,
+   "score": 39.88,
+   "n": 10
+  },
+  {
+   "round": 26,
+   "target": "bed1",
+   "accepted": false,
+   "score": 45.68,
+   "n": 11
+  },
+  {
+   "round": 27,
+   "target": "bed1",
+   "accepted": false,
+   "score": 35.74,
+   "n": 10
+  },
+  {
+   "round": 28,
+   "target": "bed1",
+   "accepted": false,
+   "score": 29.02,
+   "n": 10
+  },
+  {
+   "round": 29,
+   "target": "bed1",
+   "accepted": false,
+   "score": 42.98,
+   "n": 11
+  },
+  {
+   "round": 30,
+   "target": "bed1",
+   "accepted": false,
+   "score": 53.68,
+   "n": 11
+  }
+ ]
+}

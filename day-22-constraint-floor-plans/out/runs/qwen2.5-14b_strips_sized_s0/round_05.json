@@ -1,0 +1,188 @@
+{
+ "round": 5,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 42.1,
+ "temperature": 0.3,
+ "repeat": false,
+ "sizing": true,
+ "proposed": {
+  "thinking": "Moving hall to an edge column to provide outside wall for living, placing bed1 at the back of its column to meet width requirements, adjusting kitchen width and depth, and ensuring all doors are properly connected.",
+  "columns": [
+   {
+    "width": 2.6,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.5
+     },
+     {
+      "name": "bed2",
+      "depth": 4.0
+     },
+     {
+      "name": "hall",
+      "depth": 1.5
+     }
+    ]
+   },
+   {
+    "width": 5.5,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 3.65
+     },
+     {
+      "name": "bed1",
+      "depth": 2.75
+     },
+     {
+      "name": "kitchen",
+      "depth": 0.9
+     }
+    ]
+   },
+   {
+    "width": 1.9,
+    "rooms": []
+   }
+  ]
+ },
+ "layout": {
+  "thinking": "Moving hall to an edge column to provide outside wall for living, placing bed1 at the back of its column to meet width requirements, adjusting kitchen width and depth, and ensuring all doors are properly connected.",
+  "columns": [
+   {
+    "width": 2.95,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.7
+     },
+     {
+      "name": "bed2",
+      "depth": 3.05
+     },
+     {
+      "name": "hall",
+      "depth": 2.25
+     }
+    ]
+   },
+   {
+    "width": 7.05,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 3.0
+     },
+     {
+      "name": "bed1",
+      "depth": 2.8
+     },
+     {
+      "name": "kitchen",
+      "depth": 1.2
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 HHHHHHKKKKKKKKKKKKKK\ny  6.0 HHHHHHKKKKKKKKKKKKKK\ny  5.5 HHHHHH11111111111111\ny  5.0 HHHHHH11111111111111\ny  4.5 ......11111111111111\ny  4.0 22222211111111111111\ny  3.5 22222211111111111111\ny  3.0 22222211111111111111\ny  2.5 222222LLLLLLLLLLLLLL\ny  2.0 222222LLLLLLLLLLLLLL\ny  1.5 222222LLLLLLLLLLLLLL\ny  1.0 BBBBBBLLLLLLLLLLLLLL\ny  0.5 BBBBBBLLLLLLLLLLLLLL\ny  0.0 BBBBBBLLLLLLLLLLLLLL\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "bath",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 2.95,
+    "h": 1.7
+   },
+   {
+    "name": "bed2",
+    "x": 0.0,
+    "y": 1.7,
+    "w": 2.95,
+    "h": 3.05
+   },
+   {
+    "name": "hall",
+    "x": 0.0,
+    "y": 4.75,
+    "w": 2.95,
+    "h": 2.25
+   },
+   {
+    "name": "living",
+    "x": 2.95,
+    "y": 0.0,
+    "w": 7.05,
+    "h": 3.0
+   },
+   {
+    "name": "bed1",
+    "x": 2.95,
+    "y": 3.0,
+    "w": 7.05,
+    "h": 2.8
+   },
+   {
+    "name": "kitchen",
+    "x": 2.95,
+    "y": 5.8,
+    "w": 7.05,
+    "h": 1.2
+   }
+  ],
+  "thinking": "Moving hall to an edge column to provide outside wall for living, placing bed1 at the back of its column to meet width requirements, adjusting kitchen width and depth, and ensuring all doors are properly connected."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "kitchen"
+   ],
+   "message": "kitchen is only 1.20 m along y, needs at least 2.2 m.",
+   "amount": 1.0000000000000002
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "kitchen",
+    "living"
+   ],
+   "message": "kitchen (x 3.0–10.0, y 5.8–7.0) and living (x 3.0–10.0, y 0.0–3.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "living"
+   ],
+   "message": "hall (x 0.0–3.0, y 4.8–7.0) and living (x 3.0–10.0, y 0.0–3.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 0.0–3.0, y 4.8–7.0) and bath (x 0.0–3.0, y 0.0–1.7) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "entrance",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall (x 0.0–3.0, y 4.8–7.0) touches the street side (y = 0) for 0.0 m, needs 0.9 m for the front door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 9.6,
+ "from_round": 2
+}

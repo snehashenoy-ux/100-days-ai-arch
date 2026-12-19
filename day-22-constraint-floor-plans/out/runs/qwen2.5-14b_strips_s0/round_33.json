@@ -1,0 +1,140 @@
+{
+ "round": 33,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 86.0,
+ "temperature": 0.8,
+ "repeat": false,
+ "layout": {
+  "thinking": "Reorganize the columns and adjust the depths to ensure all doors are properly connected.",
+  "columns": [
+   {
+    "width": 2.5,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.6
+     },
+     {
+      "name": "bed1",
+      "depth": 5.4
+     }
+    ]
+   },
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 2.1
+     },
+     {
+      "name": "living",
+      "depth": 4.9
+     }
+    ]
+   },
+   {
+    "width": 4.5,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.7
+     },
+     {
+      "name": "bed2",
+      "depth": 3.3
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 11111LLLLLL222222222\ny  6.0 11111LLLLLL222222222\ny  5.5 11111LLLLLL222222222\ny  5.0 11111LLLLLL222222222\ny  4.5 11111LLLLLL222222222\ny  4.0 11111LLLLLL222222222\ny  3.5 11111LLLLLL222222222\ny  3.0 11111LLLLLLKKKKKKKKK\ny  2.5 11111LLLLLLKKKKKKKKK\ny  2.0 11111LLLLLLKKKKKKKKK\ny  1.5 11111HHHHHHKKKKKKKKK\ny  1.0 BBBBBHHHHHHKKKKKKKKK\ny  0.5 BBBBBHHHHHHKKKKKKKKK\ny  0.0 BBBBBHHHHHHKKKKKKKKK\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "bath",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 2.5,
+    "h": 1.6
+   },
+   {
+    "name": "bed1",
+    "x": 0.0,
+    "y": 1.6,
+    "w": 2.5,
+    "h": 5.4
+   },
+   {
+    "name": "hall",
+    "x": 2.5,
+    "y": 0.0,
+    "w": 3.0,
+    "h": 2.1
+   },
+   {
+    "name": "living",
+    "x": 2.5,
+    "y": 2.1,
+    "w": 3.0,
+    "h": 4.9
+   },
+   {
+    "name": "kitchen",
+    "x": 5.5,
+    "y": 0.0,
+    "w": 4.5,
+    "h": 3.7
+   },
+   {
+    "name": "bed2",
+    "x": 5.5,
+    "y": 3.7,
+    "w": 4.5,
+    "h": 3.3
+   }
+  ],
+  "thinking": "Reorganize the columns and adjust the depths to ensure all doors are properly connected."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.50 m along x, needs at least 2.8 m.",
+   "amount": 0.2999999999999998
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "living"
+   ],
+   "message": "living is 3.0 m (x) × 4.9 m (y) = 14.7 m², needs at least 20 m²: at this depth it needs 4.1 m along x, or at this width 6.7 m along y.",
+   "amount": 5.299999999999999
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed1"
+   ],
+   "message": "hall (x 2.5–5.5, y 0.0–2.1) and bed1 (x 0.0–2.5, y 1.6–7.0) share 0.5 m of wall, need 0.9 m for a door.",
+   "amount": 0.4
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed2"
+   ],
+   "message": "hall (x 2.5–5.5, y 0.0–2.1) and bed2 (x 5.5–10.0, y 3.7–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 10.9,
+ "from_round": 24
+}

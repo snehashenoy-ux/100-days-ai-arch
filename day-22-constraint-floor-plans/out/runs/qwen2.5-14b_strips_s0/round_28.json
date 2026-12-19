@@ -1,0 +1,135 @@
+{
+ "round": 28,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 34.4,
+ "temperature": 0.3,
+ "repeat": true,
+ "layout": {
+  "thinking": "Move hall to the middle column and adjust living and kitchen widths to ensure all required doors are properly placed.",
+  "columns": [
+   {
+    "width": 2.8,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.6
+     },
+     {
+      "name": "bed1",
+      "depth": 5.4
+     }
+    ]
+   },
+   {
+    "width": 4.4,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 2.1
+     },
+     {
+      "name": "living",
+      "depth": 4.9
+     }
+    ]
+   },
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.7
+     },
+     {
+      "name": "bed2",
+      "depth": 3.5
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [
+  "column widths added up to 10.2 m, scaled to 10 m",
+  "depths in the column with kitchen, bed2 added up to 7.2 m, scaled to 7 m"
+ ],
+ "map": "y  6.5 11111.LLLLLLLL222222\ny  6.0 11111.LLLLLLLL222222\ny  5.5 11111.LLLLLLLL222222\ny  5.0 11111.LLLLLLLL222222\ny  4.5 11111.LLLLLLLL222222\ny  4.0 11111.LLLLLLLL222222\ny  3.5 11111.LLLLLLLL222222\ny  3.0 11111.LLLLLLLLKKKKKK\ny  2.5 11111.LLLLLLLLKKKKKK\ny  2.0 11111.LLLLLLLLKKKKKK\ny  1.5 11111.HHHHHHHHKKKKKK\ny  1.0 BBBBB.HHHHHHHHKKKKKK\ny  0.5 BBBBB.HHHHHHHHKKKKKK\ny  0.0 BBBBB.HHHHHHHHKKKKKK\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "bath",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 2.75,
+    "h": 1.6
+   },
+   {
+    "name": "bed1",
+    "x": 0.0,
+    "y": 1.6,
+    "w": 2.75,
+    "h": 5.4
+   },
+   {
+    "name": "hall",
+    "x": 2.75,
+    "y": 0.0,
+    "w": 4.31,
+    "h": 2.1
+   },
+   {
+    "name": "living",
+    "x": 2.75,
+    "y": 2.1,
+    "w": 4.31,
+    "h": 4.9
+   },
+   {
+    "name": "kitchen",
+    "x": 7.06,
+    "y": 0.0,
+    "w": 2.94,
+    "h": 3.6
+   },
+   {
+    "name": "bed2",
+    "x": 7.06,
+    "y": 3.6,
+    "w": 2.94,
+    "h": 3.4
+   }
+  ],
+  "thinking": "Move hall to the middle column and adjust living and kitchen widths to ensure all required doors are properly placed."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.75 m along x, needs at least 2.8 m.",
+   "amount": 0.04999999999999982
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed1"
+   ],
+   "message": "hall (x 2.8–7.1, y 0.0–2.1) and bed1 (x 0.0–2.8, y 1.6–7.0) share 0.5 m of wall, need 0.9 m for a door.",
+   "amount": 0.4
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed2"
+   ],
+   "message": "hall (x 2.8–7.1, y 0.0–2.1) and bed2 (x 7.1–10.0, y 3.6–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 4.35,
+ "from_round": 24
+}

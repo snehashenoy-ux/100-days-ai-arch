@@ -1,0 +1,122 @@
+{
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "temperature": 0.3,
+ "passed": false,
+ "best_round": 9,
+ "rounds": [
+  {
+   "round": 0,
+   "seconds": 72.1,
+   "score": 9.94,
+   "n": 5,
+   "from_round": null
+  },
+  {
+   "round": 1,
+   "seconds": 37.6,
+   "score": 15.36,
+   "n": 6,
+   "from_round": 0
+  },
+  {
+   "round": 2,
+   "seconds": 32.9,
+   "score": 8.85,
+   "n": 5,
+   "from_round": 0
+  },
+  {
+   "round": 3,
+   "seconds": 41.9,
+   "score": 8.85,
+   "n": 5,
+   "from_round": 2
+  },
+  {
+   "round": 4,
+   "seconds": 44.7,
+   "score": 12.0,
+   "n": 4,
+   "from_round": 2
+  },
+  {
+   "round": 5,
+   "seconds": 42.1,
+   "score": 9.6,
+   "n": 5,
+   "from_round": 2
+  },
+  {
+   "round": 6,
+   "seconds": 39.8,
+   "score": 12.9,
+   "n": 2,
+   "from_round": 2
+  },
+  {
+   "round": 7,
+   "seconds": 43.4,
+   "score": 8.85,
+   "n": 5,
+   "from_round": 2
+  },
+  {
+   "round": 8,
+   "seconds": 42.5,
+   "score": 6.1,
+   "n": 3,
+   "from_round": 2
+  },
+  {
+   "round": 9,
+   "seconds": 40.5,
+   "score": 6.0,
+   "n": 3,
+   "from_round": 8
+  },
+  {
+   "round": 10,
+   "seconds": 43.1,
+   "score": 6.0,
+   "n": 3,
+   "from_round": 9
+  },
+  {
+   "round": 11,
+   "seconds": 44.0,
+   "score": 10.5,
+   "n": 6,
+   "from_round": 9
+  },
+  {
+   "round": 12,
+   "seconds": 37.4,
+   "score": 6.1,
+   "n": 3,
+   "from_round": 9
+  },
+  {
+   "round": 13,
+   "seconds": 38.8,
+   "score": 6.1,
+   "n": 3,
+   "from_round": 9
+  },
+  {
+   "round": 14,
+   "seconds": 28.6,
+   "score": 6.0,
+   "n": 3,
+   "from_round": 9
+  },
+  {
+   "round": 15,
+   "seconds": 28.2,
+   "score": 6.1,
+   "n": 3,
+   "from_round": 9
+  }
+ ]
+}

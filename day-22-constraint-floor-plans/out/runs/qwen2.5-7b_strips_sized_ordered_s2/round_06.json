@@ -1,0 +1,148 @@
+{
+ "round": 6,
+ "model": "qwen2.5:7b",
+ "seed": 2,
+ "mode": "strips",
+ "seconds": 47.7,
+ "temperature": 0.3,
+ "repeat": false,
+ "sizing": true,
+ "samples": [
+  12.9
+ ],
+ "picked": 0,
+ "ordering": true,
+ "reordered": true,
+ "proposed": {
+  "thinking": "Move kitchen to be adjacent to living room and increase its depth, and make hall the first room in column 2 to ensure it touches the street side.",
+  "columns": [
+   {
+    "width": 7.0,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.1
+     },
+     {
+      "name": "living",
+      "depth": 3.9
+     }
+    ]
+   },
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 2.85
+     },
+     {
+      "name": "bed2",
+      "depth": 1.75
+     },
+     {
+      "name": "bath",
+      "depth": 2.4
+     }
+    ]
+   }
+  ]
+ },
+ "layout": {
+  "thinking": "Move kitchen to be adjacent to living room and increase its depth, and make hall the first room in column 2 to ensure it touches the street side.",
+  "columns": [
+   {
+    "width": 6.0,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.1
+     },
+     {
+      "name": "living",
+      "depth": 3.9
+     }
+    ]
+   },
+   {
+    "width": 4.0,
+    "rooms": [
+     {
+      "name": "bed2",
+      "depth": 2.75
+     },
+     {
+      "name": "hall",
+      "depth": 1.85
+     },
+     {
+      "name": "bath",
+      "depth": 2.4
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 LLLLLLLLLLLLBBBBBBBB\ny  6.0 LLLLLLLLLLLLBBBBBBBB\ny  5.5 LLLLLLLLLLLLBBBBBBBB\ny  5.0 LLLLLLLLLLLLBBBBBBBB\ny  4.5 LLLLLLLLLLLLBBBBBBBB\ny  4.0 LLLLLLLLLLLLHHHHHHHH\ny  3.5 LLLLLLLLLLLLHHHHHHHH\ny  3.0 LLLLLLLLLLLLHHHHHHHH\ny  2.5 KKKKKKKKKKKK........\ny  2.0 KKKKKKKKKKKK22222222\ny  1.5 KKKKKKKKKKKK22222222\ny  1.0 KKKKKKKKKKKK22222222\ny  0.5 KKKKKKKKKKKK22222222\ny  0.0 KKKKKKKKKKKK22222222\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "kitchen",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 6.0,
+    "h": 3.1
+   },
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 3.1,
+    "w": 6.0,
+    "h": 3.9
+   },
+   {
+    "name": "bed2",
+    "x": 6.0,
+    "y": 0.0,
+    "w": 4.0,
+    "h": 2.75
+   },
+   {
+    "name": "hall",
+    "x": 6.0,
+    "y": 2.75,
+    "w": 4.0,
+    "h": 1.85
+   },
+   {
+    "name": "bath",
+    "x": 6.0,
+    "y": 4.6,
+    "w": 4.0,
+    "h": 2.4
+   }
+  ],
+  "thinking": "Move kitchen to be adjacent to living room and increase its depth, and make hall the first room in column 2 to ensure it touches the street side."
+ },
+ "problems": [
+  {
+   "kind": "missing",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is missing.",
+   "amount": 10.0
+  },
+  {
+   "kind": "entrance",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall (x 6.0–10.0, y 2.8–4.6) touches the street side (y = 0) for 0.0 m, needs 0.9 m for the front door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 12.9,
+ "from_round": 2
+}

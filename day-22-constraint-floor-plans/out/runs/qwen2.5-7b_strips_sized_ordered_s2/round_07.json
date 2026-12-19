@@ -1,0 +1,180 @@
+{
+ "round": 7,
+ "model": "qwen2.5:7b",
+ "seed": 2,
+ "mode": "strips",
+ "seconds": 41.3,
+ "temperature": 0.3,
+ "repeat": false,
+ "sizing": true,
+ "samples": [
+  6.9
+ ],
+ "picked": 0,
+ "ordering": true,
+ "reordered": true,
+ "proposed": {
+  "thinking": "Move kitchen to be directly next to living since it needs more depth, and adjust hall to touch the street side.",
+  "columns": [
+   {
+    "width": 7.0,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 3.2
+     },
+     {
+      "name": "kitchen",
+      "depth": 2.8
+     }
+    ]
+   },
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 1.95
+     },
+     {
+      "name": "bed1",
+      "depth": 4.05
+     },
+     {
+      "name": "bed2",
+      "depth": 1.0
+     },
+     {
+      "name": "bath",
+      "depth": 0.8
+     }
+    ]
+   }
+  ]
+ },
+ "layout": {
+  "thinking": "Move kitchen to be directly next to living since it needs more depth, and adjust hall to touch the street side.",
+  "columns": [
+   {
+    "width": 4.5,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 4.75
+     },
+     {
+      "name": "kitchen",
+      "depth": 2.25
+     }
+    ]
+   },
+   {
+    "width": 5.5,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 0.95
+     },
+     {
+      "name": "bed1",
+      "depth": 2.35
+     },
+     {
+      "name": "hall",
+      "depth": 1.1
+     },
+     {
+      "name": "bed2",
+      "depth": 2.6
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 KKKKKKKKK22222222222\ny  6.0 KKKKKKKKK22222222222\ny  5.5 KKKKKKKKK22222222222\ny  5.0 KKKKKKKKK22222222222\ny  4.5 .........22222222222\ny  4.0 LLLLLLLLLHHHHHHHHHHH\ny  3.5 LLLLLLLLLHHHHHHHHHHH\ny  3.0 LLLLLLLLL11111111111\ny  2.5 LLLLLLLLL11111111111\ny  2.0 LLLLLLLLL11111111111\ny  1.5 LLLLLLLLL11111111111\ny  1.0 LLLLLLLLL11111111111\ny  0.5 LLLLLLLLLBBBBBBBBBBB\ny  0.0 LLLLLLLLLBBBBBBBBBBB\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 4.5,
+    "h": 4.75
+   },
+   {
+    "name": "kitchen",
+    "x": 0.0,
+    "y": 4.75,
+    "w": 4.5,
+    "h": 2.25
+   },
+   {
+    "name": "bath",
+    "x": 4.5,
+    "y": 0.0,
+    "w": 5.5,
+    "h": 0.95
+   },
+   {
+    "name": "bed1",
+    "x": 4.5,
+    "y": 0.95,
+    "w": 5.5,
+    "h": 2.35
+   },
+   {
+    "name": "hall",
+    "x": 4.5,
+    "y": 3.3,
+    "w": 5.5,
+    "h": 1.1
+   },
+   {
+    "name": "bed2",
+    "x": 4.5,
+    "y": 4.4,
+    "w": 5.5,
+    "h": 2.6
+   }
+  ],
+  "thinking": "Move kitchen to be directly next to living since it needs more depth, and adjust hall to touch the street side."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "bath"
+   ],
+   "message": "bath is only 0.95 m along y, needs at least 1.6 m.",
+   "amount": 0.6500000000000001
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.35 m along y, needs at least 2.8 m.",
+   "amount": 0.44999999999999973
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 4.5–10.0, y 3.3–4.4) and bath (x 4.5–10.0, y 0.0–0.9) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "entrance",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall (x 4.5–10.0, y 3.3–4.4) touches the street side (y = 0) for 0.0 m, needs 0.9 m for the front door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 6.9,
+ "from_round": 2
+}

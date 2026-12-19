@@ -1,0 +1,140 @@
+{
+ "round": 10,
+ "model": "qwen2.5:7b",
+ "seed": 2,
+ "mode": "strips",
+ "seconds": 38.4,
+ "temperature": 0.3,
+ "repeat": false,
+ "sizing": true,
+ "samples": [
+  11.0
+ ],
+ "picked": 0,
+ "ordering": true,
+ "reordered": true,
+ "proposed": {
+  "thinking": "Move the hall to be first in its column, at the street side, and adjust the kitchen and living room to fit the width constraints.",
+  "columns": [
+   {
+    "width": 7.05,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 0.9
+     },
+     {
+      "name": "living",
+      "depth": 3.15
+     }
+    ]
+   },
+   {
+    "width": 2.95,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 2.2
+     },
+     {
+      "name": "bed2",
+      "depth": 0.85
+     },
+     {
+      "name": "bath",
+      "depth": 1.85
+     }
+    ]
+   }
+  ]
+ },
+ "layout": {
+  "thinking": "Move the hall to be first in its column, at the street side, and adjust the kitchen and living room to fit the width constraints.",
+  "columns": [
+   {
+    "width": 6.05,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 2.55
+     },
+     {
+      "name": "living",
+      "depth": 4.45
+     }
+    ]
+   },
+   {
+    "width": 3.95,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.65
+     },
+     {
+      "name": "bed2",
+      "depth": 2.7
+     },
+     {
+      "name": "kitchen",
+      "depth": 2.65
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 LLLLLLLLLLLLKKKKKKKK\ny  6.0 LLLLLLLLLLLLKKKKKKKK\ny  5.5 LLLLLLLLLLLLKKKKKKKK\ny  5.0 LLLLLLLLLLLLKKKKKKKK\ny  4.5 LLLLLLLLLLLLKKKKKKKK\ny  4.0 LLLLLLLLLLLL22222222\ny  3.5 LLLLLLLLLLLL22222222\ny  3.0 LLLLLLLLLLLL22222222\ny  2.5 LLLLLLLLLLLL22222222\ny  2.0 HHHHHHHHHHHH22222222\ny  1.5 HHHHHHHHHHHH22222222\ny  1.0 HHHHHHHHHHHHBBBBBBBB\ny  0.5 HHHHHHHHHHHHBBBBBBBB\ny  0.0 HHHHHHHHHHHHBBBBBBBB\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "hall",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 6.05,
+    "h": 2.55
+   },
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 2.55,
+    "w": 6.05,
+    "h": 4.45
+   },
+   {
+    "name": "bath",
+    "x": 6.05,
+    "y": 0.0,
+    "w": 3.95,
+    "h": 1.65
+   },
+   {
+    "name": "bed2",
+    "x": 6.05,
+    "y": 1.65,
+    "w": 3.95,
+    "h": 2.7
+   },
+   {
+    "name": "kitchen",
+    "x": 6.05,
+    "y": 4.35,
+    "w": 3.95,
+    "h": 2.65
+   }
+  ],
+  "thinking": "Move the hall to be first in its column, at the street side, and adjust the kitchen and living room to fit the width constraints."
+ },
+ "problems": [
+  {
+   "kind": "missing",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is missing.",
+   "amount": 10.0
+  }
+ ],
+ "score": 11.0,
+ "from_round": 2
+}

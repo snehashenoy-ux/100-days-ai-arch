@@ -1,0 +1,45 @@
+{
+ "model": "qwen2.5:7b",
+ "seed": 0,
+ "mode": "strips",
+ "temperature": 0.3,
+ "passed": true,
+ "best_round": 4,
+ "rounds": [
+  {
+   "round": 0,
+   "seconds": 51.6,
+   "score": 8.78,
+   "n": 5,
+   "from_round": null
+  },
+  {
+   "round": 1,
+   "seconds": 41.2,
+   "score": 5.7,
+   "n": 3,
+   "from_round": 0
+  },
+  {
+   "round": 2,
+   "seconds": 49.4,
+   "score": 3.15,
+   "n": 2,
+   "from_round": 1
+  },
+  {
+   "round": 3,
+   "seconds": 53.5,
+   "score": 5.7,
+   "n": 3,
+   "from_round": 2
+  },
+  {
+   "round": 4,
+   "seconds": 19.0,
+   "score": 0,
+   "n": 0,
+   "from_round": 2
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "round": 19,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 37.1,
+ "temperature": 0.8,
+ "repeat": false,
+ "layout": {
+  "thinking": "Increased bed1 width to meet its minimum requirement and adjusted kitchen depth to provide sufficient area. Rearranged living to ensure it meets its size requirements while maintaining door connections.",
+  "columns": [
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.6
+     },
+     {
+      "name": "bed1",
+      "depth": 5.4
+     }
+    ]
+   },
+   {
+    "width": 5.2,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 4.9
+     },
+     {
+      "name": "hall",
+      "depth": 2.1
+     }
+    ]
+   },
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.7
+     },
+     {
+      "name": "bed2",
+      "depth": 3.5
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [
+  "column widths added up to 11.2 m, scaled to 10 m",
+  "depths in the column with kitchen, bed2 added up to 7.2 m, scaled to 7 m"
+ ],
+ "map": "y  6.5 11111HHHHHHHHHH22222\ny  6.0 11111HHHHHHHHHH22222\ny  5.5 11111HHHHHHHHHH22222\ny  5.0 11111HHHHHHHHHH22222\ny  4.5 11111LLLLLLLLLL22222\ny  4.0 11111LLLLLLLLLL22222\ny  3.5 11111LLLLLLLLLL22222\ny  3.0 11111LLLLLLLLLLKKKKK\ny  2.5 11111LLLLLLLLLLKKKKK\ny  2.0 11111LLLLLLLLLLKKKKK\ny  1.5 11111LLLLLLLLLLKKKKK\ny  1.0 BBBBBLLLLLLLLLLKKKKK\ny  0.5 BBBBBLLLLLLLLLLKKKKK\ny  0.0 BBBBBLLLLLLLLLLKKKKK\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "bath",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 2.68,
+    "h": 1.6
+   },
+   {
+    "name": "bed1",
+    "x": 0.0,
+    "y": 1.6,
+    "w": 2.68,
+    "h": 5.4
+   },
+   {
+    "name": "living",
+    "x": 2.68,
+    "y": 0.0,
+    "w": 4.64,
+    "h": 4.9
+   },
+   {
+    "name": "hall",
+    "x": 2.68,
+    "y": 4.9,
+    "w": 4.64,
+    "h": 2.1
+   },
+   {
+    "name": "kitchen",
+    "x": 7.32,
+    "y": 0.0,
+    "w": 2.68,
+    "h": 3.6
+   },
+   {
+    "name": "bed2",
+    "x": 7.32,
+    "y": 3.6,
+    "w": 2.68,
+    "h": 3.4
+   }
+  ],
+  "thinking": "Increased bed1 width to meet its minimum requirement and adjusted kitchen depth to provide sufficient area. Rearranged living to ensure it meets its size requirements while maintaining door connections."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.68 m along x, needs at least 2.8 m.",
+   "amount": 0.11999999999999966
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 2.7–7.3, y 4.9–7.0) and bath (x 0.0–2.7, y 0.0–1.6) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "entrance",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall (x 2.7–7.3, y 4.9–7.0) touches the street side (y = 0) for 0.0 m, needs 0.9 m for the front door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 4.92,
+ "from_round": 17
+}

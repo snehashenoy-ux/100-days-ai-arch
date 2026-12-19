@@ -1,0 +1,211 @@
+{
+ "round": 7,
+ "model": "qwen2.5:14b",
+ "seed": 1,
+ "mode": "strips",
+ "seconds": 50.8,
+ "temperature": 0.3,
+ "repeat": false,
+ "layout": {
+  "thinking": "Reorganize the columns and adjust room sizes to ensure all requirements are met.",
+  "columns": [
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 5.0
+     },
+     {
+      "name": "hall",
+      "depth": 2.0
+     }
+    ]
+   },
+   {
+    "width": 2.6,
+    "rooms": [
+     {
+      "name": "bed1",
+      "depth": 4.0
+     },
+     {
+      "name": "bath",
+      "depth": 3.0
+     }
+    ]
+   },
+   {
+    "width": 2.2,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.64
+     },
+     {
+      "name": "bed2",
+      "depth": 3.36
+     }
+    ]
+   },
+   {
+    "width": 1.8,
+    "rooms": []
+   },
+   {
+    "width": 0.8,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 5.0
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [
+  "column widths added up to 8.6 m, scaled to 10 m",
+  "depths in the column with hall added up to 5 m, scaled to 7 m"
+ ],
+ "map": "y  6.5 .......BBBBBB22222HH\ny  6.0 .......BBBBBB22222HH\ny  5.5 .......BBBBBB22222HH\ny  5.0 .......BBBBBB22222HH\ny  4.5 LLLLLLLBBBBBB22222HH\ny  4.0 LLLLLLLBBBBBB22222HH\ny  3.5 LLLLLLL11111122222HH\ny  3.0 LLLLLLL111111KKKKKHH\ny  2.5 LLLLLLL111111KKKKKHH\ny  2.0 LLLLLLL111111KKKKKHH\ny  1.5 LLLLLLL111111KKKKKHH\ny  1.0 LLLLLLL111111KKKKKHH\ny  0.5 LLLLLLL111111KKKKKHH\ny  0.0 LLLLLLL111111KKKKKHH\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 3.49,
+    "h": 5.0
+   },
+   {
+    "name": "hall",
+    "x": 0.0,
+    "y": 5.0,
+    "w": 3.49,
+    "h": 2.0
+   },
+   {
+    "name": "bed1",
+    "x": 3.49,
+    "y": 0.0,
+    "w": 3.02,
+    "h": 4.0
+   },
+   {
+    "name": "bath",
+    "x": 3.49,
+    "y": 4.0,
+    "w": 3.02,
+    "h": 3.0
+   },
+   {
+    "name": "kitchen",
+    "x": 6.51,
+    "y": 0.0,
+    "w": 2.56,
+    "h": 3.64
+   },
+   {
+    "name": "bed2",
+    "x": 6.51,
+    "y": 3.64,
+    "w": 2.56,
+    "h": 3.36
+   },
+   {
+    "name": "hall",
+    "x": 9.07,
+    "y": 0.0,
+    "w": 0.93,
+    "h": 7.0
+   }
+  ],
+  "thinking": "Reorganize the columns and adjust room sizes to ensure all requirements are met."
+ },
+ "problems": [
+  {
+   "kind": "missing",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall appears 2 times; each room once.",
+   "amount": 5.0
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "living"
+   ],
+   "message": "living is 3.5 m (x) × 5.0 m (y) = 17.5 m², needs at least 20 m²: at this depth it needs 4.0 m along x, or at this width 5.7 m along y.",
+   "amount": 2.549999999999997
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall is only 0.93 m along x, needs at least 1.1 m.",
+   "amount": 0.17000000000000004
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is 2.6 m (x) × 3.4 m (y) = 8.6 m², needs at least 9 m²: at this depth it needs 2.7 m along x, or at this width 3.5 m along y.",
+   "amount": 0.39839999999999876
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is only 2.56 m along x, needs at least 2.6 m.",
+   "amount": 0.040000000000000036
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "kitchen",
+    "living"
+   ],
+   "message": "kitchen (x 6.5–9.1, y 0.0–3.6) and living (x 0.0–3.5, y 0.0–5.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "living"
+   ],
+   "message": "hall (x 9.1–10.0, y 0.0–7.0) and living (x 0.0–3.5, y 0.0–5.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed1"
+   ],
+   "message": "hall (x 9.1–10.0, y 0.0–7.0) and bed1 (x 3.5–6.5, y 0.0–4.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 9.1–10.0, y 0.0–7.0) and bath (x 3.5–6.5, y 4.0–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "gaps",
+   "rooms": [],
+   "message": "Rooms fill 63.0 of 70 m², need 66.5. Empty: 7.0 m² at x 0.0–3.5, y 5.0–7.0.",
+   "amount": 3.480000000000004
+  }
+ ],
+ "score": 25.238,
+ "from_round": 0
+}

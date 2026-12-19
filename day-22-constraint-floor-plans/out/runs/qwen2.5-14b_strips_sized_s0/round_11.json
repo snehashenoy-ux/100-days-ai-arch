@@ -1,0 +1,201 @@
+{
+ "round": 11,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 44.0,
+ "temperature": 0.3,
+ "repeat": false,
+ "sizing": true,
+ "proposed": {
+  "thinking": "Move living to an outside wall, increase bed1 width, reorder hall and bath.",
+  "columns": [
+   {
+    "width": 2.6,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 1.1
+     },
+     {
+      "name": "bath",
+      "depth": 3.3
+     }
+    ]
+   },
+   {
+    "width": 5.5,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 3.65
+     },
+     {
+      "name": "kitchen",
+      "depth": 2.25
+     },
+     {
+      "name": "bed1",
+      "depth": 1.0
+     }
+    ]
+   },
+   {
+    "width": 1.9,
+    "rooms": [
+     {
+      "name": "bed2",
+      "depth": 7.0
+     }
+    ]
+   }
+  ]
+ },
+ "layout": {
+  "thinking": "Move living to an outside wall, increase bed1 width, reorder hall and bath.",
+  "columns": [
+   {
+    "width": 1.6,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 4.25
+     },
+     {
+      "name": "bath",
+      "depth": 2.75
+     }
+    ]
+   },
+   {
+    "width": 5.9,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 3.4
+     },
+     {
+      "name": "kitchen",
+      "depth": 1.4
+     },
+     {
+      "name": "bed1",
+      "depth": 2.2
+     }
+    ]
+   },
+   {
+    "width": 2.5,
+    "rooms": [
+     {
+      "name": "bed2",
+      "depth": 7.0
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 BBB11111111111122222\ny  6.0 BBB11111111111122222\ny  5.5 BBB11111111111122222\ny  5.0 BBB11111111111122222\ny  4.5 BBBKKKKKKKKKKKK22222\ny  4.0 ...KKKKKKKKKKKK22222\ny  3.5 HHHKKKKKKKKKKKK22222\ny  3.0 HHHLLLLLLLLLLLL22222\ny  2.5 HHHLLLLLLLLLLLL22222\ny  2.0 HHHLLLLLLLLLLLL22222\ny  1.5 HHHLLLLLLLLLLLL22222\ny  1.0 HHHLLLLLLLLLLLL22222\ny  0.5 HHHLLLLLLLLLLLL22222\ny  0.0 HHHLLLLLLLLLLLL22222\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "hall",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1.6,
+    "h": 4.25
+   },
+   {
+    "name": "bath",
+    "x": 0.0,
+    "y": 4.25,
+    "w": 1.6,
+    "h": 2.75
+   },
+   {
+    "name": "living",
+    "x": 1.6,
+    "y": 0.0,
+    "w": 5.9,
+    "h": 3.4
+   },
+   {
+    "name": "kitchen",
+    "x": 1.6,
+    "y": 3.4,
+    "w": 5.9,
+    "h": 1.4
+   },
+   {
+    "name": "bed1",
+    "x": 1.6,
+    "y": 4.8,
+    "w": 5.9,
+    "h": 2.2
+   },
+   {
+    "name": "bed2",
+    "x": 7.5,
+    "y": 0.0,
+    "w": 2.5,
+    "h": 7.0
+   }
+  ],
+  "thinking": "Move living to an outside wall, increase bed1 width, reorder hall and bath."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "kitchen"
+   ],
+   "message": "kitchen is only 1.40 m along y, needs at least 2.2 m.",
+   "amount": 0.8000000000000003
+  },
+  {
+   "kind": "window",
+   "rooms": [
+    "kitchen"
+   ],
+   "message": "kitchen has 0.0 m of outside wall, needs 1.2 m for a window; move it to an edge of the flat.",
+   "amount": 1.2
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.20 m along y, needs at least 2.8 m.",
+   "amount": 0.5999999999999996
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is only 2.50 m along x, needs at least 2.6 m.",
+   "amount": 0.10000000000000009
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed1"
+   ],
+   "message": "hall (x 0.0–1.6, y 0.0–4.2) and bed1 (x 1.6–7.5, y 4.8–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed2"
+   ],
+   "message": "hall (x 0.0–1.6, y 0.0–4.2) and bed2 (x 7.5–10.0, y 0.0–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 10.5,
+ "from_round": 9
+}

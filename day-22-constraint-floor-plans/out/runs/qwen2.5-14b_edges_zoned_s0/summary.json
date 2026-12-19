@@ -1,0 +1,74 @@
+{
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "temperature": 0.3,
+ "format": "edges",
+ "zoning": true,
+ "passed": false,
+ "best_round": 5,
+ "rounds": [
+  {
+   "round": 0,
+   "seconds": 90.8,
+   "score": 71.8,
+   "from_round": null,
+   "n": 13
+  },
+  {
+   "round": 1,
+   "seconds": 85.4,
+   "score": 50.94,
+   "from_round": 0,
+   "n": 12
+  },
+  {
+   "round": 2,
+   "seconds": 78.2,
+   "score": 41.58,
+   "from_round": 1,
+   "n": 11
+  },
+  {
+   "round": 3,
+   "seconds": 77.5,
+   "score": 35.7,
+   "from_round": 2,
+   "n": 12
+  },
+  {
+   "round": 4,
+   "seconds": 75.6,
+   "score": 39.9,
+   "from_round": 3,
+   "n": 12
+  },
+  {
+   "round": 5,
+   "seconds": 75.6,
+   "score": 33.0,
+   "from_round": 3,
+   "n": 8
+  },
+  {
+   "round": 6,
+   "seconds": 57.7,
+   "score": 34.8,
+   "from_round": 5,
+   "n": 8
+  },
+  {
+   "round": 7,
+   "seconds": 35.3,
+   "score": 46.12,
+   "from_round": 5,
+   "n": 11
+  },
+  {
+   "round": 8,
+   "seconds": 32.3,
+   "score": 39.64,
+   "from_round": 5,
+   "n": 10
+  }
+ ]
+}

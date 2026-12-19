@@ -1,0 +1,172 @@
+{
+ "round": 9,
+ "model": "qwen2.5:7b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 12.5,
+ "temperature": 0.3,
+ "repeat": false,
+ "layout": {
+  "thinking": "Increase the width and depth of bed1 to meet its minimum requirements.",
+  "columns": [
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 6.7
+     }
+    ]
+   },
+   {
+    "width": 2.8,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 4.9
+     },
+     {
+      "name": "kitchen",
+      "depth": 3.1
+     }
+    ]
+   },
+   {
+    "width": 4.2,
+    "rooms": [
+     {
+      "name": "bed1",
+      "depth": 4.0
+     },
+     {
+      "name": "bed2",
+      "depth": 2.8
+     },
+     {
+      "name": "bath",
+      "depth": 3.7
+     }
+    ]
+   },
+   {
+    "width": 0.0,
+    "rooms": []
+   }
+  ]
+ },
+ "notes": [
+  "depths in the column with living added up to 6.7 m, scaled to 7 m",
+  "depths in the column with hall, kitchen added up to 8 m, scaled to 7 m",
+  "depths in the column with bed1, bed2, bath added up to 10.5 m, scaled to 7 m"
+ ],
+ "map": "y  6.5 LLLLLLKKKKKKBBBBBBBB\ny  6.0 LLLLLLKKKKKKBBBBBBBB\ny  5.5 LLLLLLKKKKKKBBBBBBBB\ny  5.0 LLLLLLKKKKKKBBBBBBBB\ny  4.5 LLLLLLKKKKKKBBBBBBBB\ny  4.0 LLLLLLHHHHHH22222222\ny  3.5 LLLLLLHHHHHH22222222\ny  3.0 LLLLLLHHHHHH22222222\ny  2.5 LLLLLLHHHHHH22222222\ny  2.0 LLLLLLHHHHHH11111111\ny  1.5 LLLLLLHHHHHH11111111\ny  1.0 LLLLLLHHHHHH11111111\ny  0.5 LLLLLLHHHHHH11111111\ny  0.0 LLLLLLHHHHHH11111111\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 3.0,
+    "h": 7.0
+   },
+   {
+    "name": "hall",
+    "x": 3.0,
+    "y": 0.0,
+    "w": 2.8,
+    "h": 4.29
+   },
+   {
+    "name": "kitchen",
+    "x": 3.0,
+    "y": 4.29,
+    "w": 2.8,
+    "h": 2.71
+   },
+   {
+    "name": "bed1",
+    "x": 5.8,
+    "y": 0.0,
+    "w": 4.2,
+    "h": 2.67
+   },
+   {
+    "name": "bed2",
+    "x": 5.8,
+    "y": 2.67,
+    "w": 4.2,
+    "h": 1.87
+   },
+   {
+    "name": "bath",
+    "x": 5.8,
+    "y": 4.53,
+    "w": 4.2,
+    "h": 2.47
+   }
+  ],
+  "thinking": "Increase the width and depth of bed1 to meet its minimum requirements."
+ },
+ "problems": [
+  {
+   "kind": "overlap",
+   "rooms": [
+    "bed2",
+    "bath"
+   ],
+   "message": "bed2 and bath overlap by 0.0 m² (x 5.8–10.0, y 4.5–4.5).",
+   "amount": 0.04199999999999911
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "kitchen"
+   ],
+   "message": "kitchen is 7.6 m², needs at least 8 m².",
+   "amount": 0.4120000000000008
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is 11.2 m², needs at least 12 m².",
+   "amount": 0.7859999999999996
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.7 m wide, needs at least 2.8 m.",
+   "amount": 0.1299999999999999
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is 7.9 m², needs at least 9 m².",
+   "amount": 1.145999999999999
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is only 1.9 m wide, needs at least 2.6 m.",
+   "amount": 0.73
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 3.0–5.8, y 0.0–4.3) and bath (x 5.8–10.0, y 4.5–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 11.146,
+ "from_round": 8
+}

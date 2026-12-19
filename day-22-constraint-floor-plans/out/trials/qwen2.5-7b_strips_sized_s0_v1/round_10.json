@@ -1,0 +1,187 @@
+{
+ "round": 10,
+ "model": "qwen2.5:7b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 18.1,
+ "temperature": 0.3,
+ "repeat": false,
+ "sizing": true,
+ "proposed": {
+  "thinking": "Increase the width of the kitchen and adjust the positions of the bedrooms to ensure they share walls with the hall.",
+  "columns": [
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 7.0
+     }
+    ]
+   },
+   {
+    "width": 2.6,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 2.5
+     },
+     {
+      "name": "bed1",
+      "depth": 4.5
+     }
+    ]
+   },
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "bed2",
+      "depth": 7.0
+     }
+    ]
+   },
+   {
+    "width": 1.8,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.8
+     },
+     {
+      "name": "kitchen",
+      "depth": 5.2
+     }
+    ]
+   }
+  ]
+ },
+ "layout": {
+  "thinking": "Increase the width of the kitchen and adjust the positions of the bedrooms to ensure they share walls with the hall.",
+  "columns": [
+   {
+    "width": 3.0,
+    "rooms": [
+     {
+      "name": "living",
+      "depth": 7.0
+     }
+    ]
+   },
+   {
+    "width": 2.85,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 1.5
+     },
+     {
+      "name": "bed1",
+      "depth": 5.5
+     }
+    ]
+   },
+   {
+    "width": 1.95,
+    "rooms": [
+     {
+      "name": "bed2",
+      "depth": 7.0
+     }
+    ]
+   },
+   {
+    "width": 2.25,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.8
+     },
+     {
+      "name": "kitchen",
+      "depth": 5.2
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [],
+ "map": "y  6.5 LLLLLL1111112222KKKK\ny  6.0 LLLLLL1111112222KKKK\ny  5.5 LLLLLL1111112222KKKK\ny  5.0 LLLLLL1111112222KKKK\ny  4.5 LLLLLL1111112222KKKK\ny  4.0 LLLLLL1111112222KKKK\ny  3.5 LLLLLL1111112222KKKK\ny  3.0 LLLLLL1111112222KKKK\ny  2.5 LLLLLL1111112222KKKK\ny  2.0 LLLLLL1111112222KKKK\ny  1.5 LLLLLL1111112222BBBB\ny  1.0 LLLLLLHHHHHH2222BBBB\ny  0.5 LLLLLLHHHHHH2222BBBB\ny  0.0 LLLLLLHHHHHH2222BBBB\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 2.99,
+    "h": 7.0
+   },
+   {
+    "name": "hall",
+    "x": 2.99,
+    "y": 0.0,
+    "w": 2.83,
+    "h": 1.5
+   },
+   {
+    "name": "bed1",
+    "x": 2.99,
+    "y": 1.5,
+    "w": 2.83,
+    "h": 5.5
+   },
+   {
+    "name": "bed2",
+    "x": 5.82,
+    "y": 0.0,
+    "w": 1.94,
+    "h": 7.0
+   },
+   {
+    "name": "bath",
+    "x": 7.76,
+    "y": 0.0,
+    "w": 2.24,
+    "h": 1.8
+   },
+   {
+    "name": "kitchen",
+    "x": 7.76,
+    "y": 1.8,
+    "w": 2.24,
+    "h": 5.2
+   }
+  ],
+  "thinking": "Increase the width of the kitchen and adjust the positions of the bedrooms to ensure they share walls with the hall."
+ },
+ "problems": [
+  {
+   "kind": "width",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is only 1.94 m along x, needs at least 2.6 m.",
+   "amount": 0.6600000000000001
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "kitchen",
+    "living"
+   ],
+   "message": "kitchen (x 7.8–10.0, y 1.8–7.0) and living (x 0.0–3.0, y 0.0–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bath"
+   ],
+   "message": "hall (x 3.0–5.8, y 0.0–1.5) and bath (x 7.8–10.0, y 0.0–1.8) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 5.46,
+ "from_round": 7
+}

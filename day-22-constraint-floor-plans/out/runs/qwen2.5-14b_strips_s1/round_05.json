@@ -1,0 +1,224 @@
+{
+ "round": 5,
+ "model": "qwen2.5:14b",
+ "seed": 1,
+ "mode": "strips",
+ "seconds": 50.8,
+ "temperature": 0.3,
+ "repeat": false,
+ "layout": {
+  "thinking": "Reallocate the width and depth to meet all requirements: ensure living has an outside wall for a window, kitchen and bed1 have their minimum widths and depths, hall is placed centrally with connections to other rooms.",
+  "columns": [
+   {
+    "width": 2.8,
+    "rooms": [
+     {
+      "name": "bed1",
+      "depth": 4.0
+     },
+     {
+      "name": "living",
+      "depth": 3.0
+     }
+    ]
+   },
+   {
+    "width": 2.6,
+    "rooms": [
+     {
+      "name": "bed2",
+      "depth": 7.0
+     }
+    ]
+   },
+   {
+    "width": 2.2,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 8.0
+     }
+    ]
+   },
+   {
+    "width": 1.6,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 4.0
+     }
+    ]
+   },
+   {
+    "width": 0.8,
+    "rooms": []
+   },
+   {
+    "width": 1.1,
+    "rooms": [
+     {
+      "name": "hall",
+      "depth": 7.0
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [
+  "column widths added up to 10.3 m, scaled to 10 m",
+  "depths in the column with kitchen added up to 8 m, scaled to 7 m",
+  "depths in the column with bath added up to 4 m, scaled to 7 m"
+ ],
+ "map": "y  6.5 LLLLL22222KKKKKBBBHH\ny  6.0 LLLLL22222KKKKKBBBHH\ny  5.5 LLLLL22222KKKKKBBBHH\ny  5.0 LLLLL22222KKKKKBBBHH\ny  4.5 LLLLL22222KKKKKBBBHH\ny  4.0 LLLLL22222KKKKKBBBHH\ny  3.5 1111122222KKKKKBBBHH\ny  3.0 1111122222KKKKKBBBHH\ny  2.5 1111122222KKKKKBBBHH\ny  2.0 1111122222KKKKKBBBHH\ny  1.5 1111122222KKKKKBBBHH\ny  1.0 1111122222KKKKKBBBHH\ny  0.5 1111122222KKKKKBBBHH\ny  0.0 1111122222KKKKKBBBHH\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "bed1",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 2.72,
+    "h": 4.0
+   },
+   {
+    "name": "living",
+    "x": 0.0,
+    "y": 4.0,
+    "w": 2.72,
+    "h": 3.0
+   },
+   {
+    "name": "bed2",
+    "x": 2.72,
+    "y": 0.0,
+    "w": 2.52,
+    "h": 7.0
+   },
+   {
+    "name": "kitchen",
+    "x": 5.24,
+    "y": 0.0,
+    "w": 2.14,
+    "h": 7.0
+   },
+   {
+    "name": "bath",
+    "x": 7.38,
+    "y": 0.0,
+    "w": 1.55,
+    "h": 7.0
+   },
+   {
+    "name": "hall",
+    "x": 8.93,
+    "y": 0.0,
+    "w": 1.07,
+    "h": 7.0
+   }
+  ],
+  "thinking": "Reallocate the width and depth to meet all requirements: ensure living has an outside wall for a window, kitchen and bed1 have their minimum widths and depths, hall is placed centrally with connections to other rooms."
+ },
+ "problems": [
+  {
+   "kind": "area",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is 2.7 m (x) × 4.0 m (y) = 10.9 m², needs at least 12 m²: at this depth it needs 3.0 m along x, or at this width 4.4 m along y.",
+   "amount": 1.1199999999999992
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.72 m along x, needs at least 2.8 m.",
+   "amount": 0.07999999999999963
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "living"
+   ],
+   "message": "living is 2.7 m (x) × 3.0 m (y) = 8.2 m², needs at least 20 m²: at this depth it needs 6.7 m along x, or at this width 7.4 m along y.",
+   "amount": 11.84
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "living"
+   ],
+   "message": "living is only 2.72 m along x, needs at least 3 m.",
+   "amount": 0.2799999999999998
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed2"
+   ],
+   "message": "bed2 is only 2.52 m along x, needs at least 2.6 m.",
+   "amount": 0.08000000000000007
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "kitchen"
+   ],
+   "message": "kitchen is only 2.14 m along x, needs at least 2.2 m.",
+   "amount": 0.06000000000000005
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bath"
+   ],
+   "message": "bath is only 1.55 m along x, needs at least 1.6 m.",
+   "amount": 0.050000000000000044
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall is only 1.07 m along x, needs at least 1.1 m.",
+   "amount": 0.030000000000000027
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "kitchen",
+    "living"
+   ],
+   "message": "kitchen (x 5.2–7.4, y 0.0–7.0) and living (x 0.0–2.7, y 4.0–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "living"
+   ],
+   "message": "hall (x 8.9–10.0, y 0.0–7.0) and living (x 0.0–2.7, y 4.0–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed1"
+   ],
+   "message": "hall (x 8.9–10.0, y 0.0–7.0) and bed1 (x 0.0–2.7, y 0.0–4.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "hall",
+    "bed2"
+   ],
+   "message": "hall (x 8.9–10.0, y 0.0–7.0) and bed2 (x 2.7–5.2, y 0.0–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 29.14,
+ "from_round": 0
+}

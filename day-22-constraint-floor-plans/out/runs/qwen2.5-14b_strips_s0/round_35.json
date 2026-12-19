@@ -1,0 +1,157 @@
+{
+ "round": 35,
+ "model": "qwen2.5:14b",
+ "seed": 0,
+ "mode": "strips",
+ "seconds": 139.1,
+ "temperature": 0.3,
+ "repeat": false,
+ "layout": {
+  "thinking": "Move bath to its own column and adjust depth for bed1 and bed2 to ensure they share walls with hall.",
+  "columns": [
+   {
+    "width": 1.6,
+    "rooms": [
+     {
+      "name": "bath",
+      "depth": 1.6
+     }
+    ]
+   },
+   {
+    "width": 3.4,
+    "rooms": [
+     {
+      "name": "bed1",
+      "depth": 2.5
+     },
+     {
+      "name": "hall",
+      "depth": 2.9
+     },
+     {
+      "name": "living",
+      "depth": 1.6
+     }
+    ]
+   },
+   {
+    "width": 5.0,
+    "rooms": [
+     {
+      "name": "kitchen",
+      "depth": 3.7
+     },
+     {
+      "name": "bed2",
+      "depth": 3.3
+     }
+    ]
+   }
+  ]
+ },
+ "notes": [
+  "depths in the column with bath added up to 1.6 m, scaled to 7 m"
+ ],
+ "map": "y  6.5 BBBLLLLLLL2222222222\ny  6.0 BBBLLLLLLL2222222222\ny  5.5 BBBLLLLLLL2222222222\ny  5.0 BBBHHHHHHH2222222222\ny  4.5 BBBHHHHHHH2222222222\ny  4.0 BBBHHHHHHH2222222222\ny  3.5 BBBHHHHHHH2222222222\ny  3.0 BBBHHHHHHHKKKKKKKKKK\ny  2.5 BBBHHHHHHHKKKKKKKKKK\ny  2.0 BBB1111111KKKKKKKKKK\ny  1.5 BBB1111111KKKKKKKKKK\ny  1.0 BBB1111111KKKKKKKKKK\ny  0.5 BBB1111111KKKKKKKKKK\ny  0.0 BBB1111111KKKKKKKKKK\nx      0   2   4   6   8   10\n(one character = 0.5 m square; each row is labelled with the y at its bottom edge, each x label sits at the left edge of its column; the flat is x 0–10, y 0–7, street at the bottom. L = living, K = kitchen, 1 = bed1, 2 = bed2, B = bath, H = hall, '.' = empty floor, '#' = overlap, blank = outside the flat)",
+ "plan": {
+  "rooms": [
+   {
+    "name": "bath",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 1.6,
+    "h": 7.0
+   },
+   {
+    "name": "bed1",
+    "x": 1.6,
+    "y": 0.0,
+    "w": 3.4,
+    "h": 2.5
+   },
+   {
+    "name": "hall",
+    "x": 1.6,
+    "y": 2.5,
+    "w": 3.4,
+    "h": 2.9
+   },
+   {
+    "name": "living",
+    "x": 1.6,
+    "y": 5.4,
+    "w": 3.4,
+    "h": 1.6
+   },
+   {
+    "name": "kitchen",
+    "x": 5.0,
+    "y": 0.0,
+    "w": 5.0,
+    "h": 3.7
+   },
+   {
+    "name": "bed2",
+    "x": 5.0,
+    "y": 3.7,
+    "w": 5.0,
+    "h": 3.3
+   }
+  ],
+  "thinking": "Move bath to its own column and adjust depth for bed1 and bed2 to ensure they share walls with hall."
+ },
+ "problems": [
+  {
+   "kind": "area",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is 3.4 m (x) × 2.5 m (y) = 8.5 m², needs at least 12 m²: at this depth it needs 4.8 m along x, or at this width 3.5 m along y.",
+   "amount": 3.5
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "bed1"
+   ],
+   "message": "bed1 is only 2.50 m along y, needs at least 2.8 m.",
+   "amount": 0.2999999999999998
+  },
+  {
+   "kind": "area",
+   "rooms": [
+    "living"
+   ],
+   "message": "living is 3.4 m (x) × 1.6 m (y) = 5.4 m², needs at least 20 m²: at this depth it needs 12.5 m along x, or at this width 5.9 m along y.",
+   "amount": 14.560000000000002
+  },
+  {
+   "kind": "width",
+   "rooms": [
+    "living"
+   ],
+   "message": "living is only 1.60 m along y, needs at least 3 m.",
+   "amount": 1.4
+  },
+  {
+   "kind": "adjacency",
+   "rooms": [
+    "kitchen",
+    "living"
+   ],
+   "message": "kitchen (x 5.0–10.0, y 0.0–3.7) and living (x 1.6–5.0, y 5.4–7.0) share 0.0 m of wall, need 0.9 m for a door.",
+   "amount": 0.9
+  },
+  {
+   "kind": "entrance",
+   "rooms": [
+    "hall"
+   ],
+   "message": "hall (x 1.6–5.0, y 2.5–5.4) touches the street side (y = 0) for 0.0 m, needs 0.9 m for the front door.",
+   "amount": 0.9
+  }
+ ],
+ "score": 27.56,
+ "from_round": 24
+}
