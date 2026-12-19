@@ -13,6 +13,11 @@ import System
 import Grasshopper as gh
 
 FOLDER = os.path.expanduser("~/Downloads/100-days-ai-arch/day-20-facade-optimiser")
+try:
+    DESIGNS_IN                                        # set by the caller (e.g. Day 21) to replay other designs
+except NameError:
+    DESIGNS_IN = os.path.join(FOLDER, "out", "replay.json")
+    DUMP_OUT = os.path.join(FOLDER, "out", "frames.json")
 doc = gh.Instances.ActiveCanvas.Document
 obj = dict((o.NickName, o) for o in doc.Objects if hasattr(o, "NickName"))
 sliders = sorted([o for o in doc.Objects if isinstance(o, gh.Kernel.Special.GH_NumberSlider)
@@ -36,7 +41,7 @@ def rects_from_mesh(mesh, values):
     return rows
 
 
-designs = json.load(open(os.path.join(FOLDER, "out", "replay.json")))
+designs = json.load(open(DESIGNS_IN))
 was_logging = log.Value
 log.Value = False
 log.ExpireSolution(False)
@@ -58,6 +63,6 @@ for d in designs:
                    "floor": [[r[0], r[1], r[3], r[4], r[6]] for r in f]})
 log.Value = was_logging
 log.ExpireSolution(False)
-with open(os.path.join(FOLDER, "out", "frames.json"), "w") as fh:   # close it, or IronPython truncates
+with open(DUMP_OUT, "w") as fh:   # close it, or IronPython truncates
     json.dump(frames, fh)
 print("dumped %d frames" % len(frames))

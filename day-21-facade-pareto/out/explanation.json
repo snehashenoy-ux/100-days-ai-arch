@@ -1,0 +1,27 @@
+{
+ "facts": "- Option A (shaded): glass covers just over a quarter of the wall, more glass in the bottom row. Compared with Option B (balanced): about a third less daylight and about a quarter less summer heat.\n- Option B (balanced): glass covers nearly half of the wall, more glass in the top row, tucked under the balcony, which shades it from the high summer sun. The middle option: nearly half as much daylight again than Option A (shaded), and just over a third less summer heat than Option C (bright).\n- Option C (bright): glass covers about two thirds of the wall, more glass in the bottom row. Compared with Option B (balanced): about half as much daylight again and nearly two thirds more summer heat.",
+ "options": [
+  {
+   "name": "shaded",
+   "headline": "Cool and calm, a bit dim",
+   "explanation": "This facade uses less glass at the top, letting in about a third less daylight but also reducing summer heat by about a quarter. It feels cooler with more privacy."
+  },
+  {
+   "name": "balanced",
+   "headline": "Balanced light and shade",
+   "explanation": "A middle ground, this facade covers nearly half the wall, with glass tucked under the balcony to block high summer sun. It lets in about a third less heat than Option C but has more daylight than Option A."
+  },
+  {
+   "name": "bright",
+   "headline": "Lots of light, warm room",
+   "explanation": "This option uses the most glass, covering about two thirds of the wall and letting in much more daylight. However, it also brings in nearly two thirds more summer heat, making the room warmer."
+  }
+ ],
+ "recommendation": "Option B (balanced) suits those who want a good balance between light and cooling. It provides more natural light than Option A while still keeping the room cooler than Option C.",
+ "figures": [
+  "28 % glass \u00b7 daylight 1.4 % \u00b7 summer heat 3,680 kWh (\u221232 % light, \u221227 % heat vs Option B (balanced))",
+  "45 % glass \u00b7 daylight 2.1 % \u00b7 summer heat 5,070 kWh",
+  "64 % glass \u00b7 daylight 3.1 % \u00b7 summer heat 8,180 kWh (+49 % light, +61 % heat vs Option B (balanced))"
+ ],
+ "invented_numbers": []
+}

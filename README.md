@@ -25,3 +25,4 @@ One AI-for-architecture project a day: tools, models, apps and experiments in co
 | 18 | [Green View Index](day-18-green-view-index/) | Python · SegFormer (ADE20K) · PyTorch · Pillow |
 | 19 | [Ask the Building Code](day-19-building-code-rag/) | Python · Ollama (nomic-embed-text, qwen2.5) · ChromaDB · PyMuPDF · Streamlit |
 | 20 | [Facade Optimiser (1/2)](day-20-facade-optimiser/) | Grasshopper · Ladybug · Galapagos · GhPython · Rhino 8 |
+| 21 | [Facade Optimiser (2/2): Pareto + AI explainer](day-21-facade-pareto/) | Grasshopper · Hops · GhPython · Ollama (qwen2.5) · Pydantic · Flask |
